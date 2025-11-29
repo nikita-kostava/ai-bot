@@ -1,0 +1,46 @@
+FROM nvidia/cuda:12.1.0-cudnn8-runtime-ubuntu22.04
+
+# Установка Python и системных зависимостей
+RUN apt-get update && apt-get install -y \
+    python3.10 \
+    python3-pip \
+    python3-dev \
+    ffmpeg \
+    libsndfile1 \
+    git \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Рабочая директория
+WORKDIR /app
+
+# Копирование файлов зависимостей
+COPY requirements.txt .
+COPY pyproject.toml .
+
+# Установка Python зависимостей
+RUN pip3 install --no-cache-dir --upgrade pip setuptools wheel
+RUN pip3 install --no-cache-dir -r requirements.txt
+
+# Установка llama-cpp-python с CUDA поддержкой
+ENV CMAKE_ARGS="-DLLAMA_CUDA=on"
+ENV FORCE_CMAKE=1
+RUN pip3 install llama-cpp-python --force-reinstall --no-cache-dir
+
+# Копирование кода приложения
+COPY apps/ /app/apps/
+COPY configs/ /app/configs/
+
+# Создание необходимых директорий
+RUN mkdir -p /app/data/raw /app/data/processed /app/data/voices /app/logs /app/models
+
+# Переменные окружения
+ENV PYTHONPATH=/app
+ENV PYTHONUNBUFFERED=1
+
+# Healthcheck
+HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=3 \
+    CMD curl -f http://localhost:8080/health || exit 1
+
+# Запуск API сервера
+CMD ["python3", "-m", "uvicorn", "apps.api.main:app", "--host", "0.0.0.0", "--port", "8080"]

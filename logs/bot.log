@@ -1,0 +1,586 @@
+2025-11-28 16:00:29 | INFO     | __main__:main - ==================================================
+2025-11-28 16:00:29 | INFO     | __main__:main - 🤖 TELEGRAM BOT ASSISTANT
+2025-11-28 16:00:29 | INFO     | __main__:main - ==================================================
+2025-11-28 16:00:29 | ERROR    | __main__:main - ❌ TELEGRAM_TOKEN не указан в .env!
+2025-11-28 16:00:29 | ERROR    | __main__:main - Получи токен у @BotFather и добавь в .env:
+2025-11-28 16:00:29 | ERROR    | __main__:main - TELEGRAM_TOKEN=ваш_токен
+2025-11-28 16:02:33 | INFO     | __main__:main - ==================================================
+2025-11-28 16:02:33 | INFO     | __main__:main - 🤖 TELEGRAM BOT ASSISTANT
+2025-11-28 16:02:33 | INFO     | __main__:main - ==================================================
+2025-11-28 16:02:33 | ERROR    | __main__:main - ❌ TELEGRAM_TOKEN не указан в .env!
+2025-11-28 16:02:33 | ERROR    | __main__:main - Получи токен у @BotFather и добавь в .env:
+2025-11-28 16:02:33 | ERROR    | __main__:main - TELEGRAM_TOKEN=ваш_токен
+2025-11-28 16:03:43 | INFO     | __main__:main - ==================================================
+2025-11-28 16:03:43 | INFO     | __main__:main - 🤖 TELEGRAM BOT ASSISTANT
+2025-11-28 16:03:43 | INFO     | __main__:main - ==================================================
+2025-11-28 16:03:43 | ERROR    | __main__:main - ❌ TELEGRAM_TOKEN не указан в .env!
+2025-11-28 16:03:43 | ERROR    | __main__:main - Получи токен у @BotFather и добавь в .env:
+2025-11-28 16:03:43 | ERROR    | __main__:main - TELEGRAM_TOKEN=ваш_токен
+2025-11-28 16:05:08 | INFO     | __main__:main - ==================================================
+2025-11-28 16:05:08 | INFO     | __main__:main - 🤖 TELEGRAM BOT ASSISTANT
+2025-11-28 16:05:08 | INFO     | __main__:main - ==================================================
+2025-11-28 16:05:08 | ERROR    | __main__:main - ❌ TELEGRAM_TOKEN не указан в .env!
+2025-11-28 16:05:08 | ERROR    | __main__:main - Получи токен у @BotFather и добавь в .env:
+2025-11-28 16:05:08 | ERROR    | __main__:main - TELEGRAM_TOKEN=ваш_токен
+2025-11-28 16:06:54 | INFO     | __main__:main - ==================================================
+2025-11-28 16:06:54 | INFO     | __main__:main - 🤖 TELEGRAM BOT ASSISTANT
+2025-11-28 16:06:54 | INFO     | __main__:main - ==================================================
+2025-11-28 16:06:54 | ERROR    | __main__:main - ❌ TELEGRAM_TOKEN не указан в .env!
+2025-11-28 16:06:54 | ERROR    | __main__:main - Получи токен у @BotFather и добавь в .env:
+2025-11-28 16:06:54 | ERROR    | __main__:main - TELEGRAM_TOKEN=ваш_токен
+2025-11-28 16:11:57 | INFO     | __main__:main - ==================================================
+2025-11-28 16:11:57 | INFO     | __main__:main - 🤖 TELEGRAM BOT ASSISTANT
+2025-11-28 16:11:57 | INFO     | __main__:main - ==================================================
+2025-11-28 16:11:57 | ERROR    | __main__:main - ❌ TELEGRAM_TOKEN не указан в .env!
+2025-11-28 16:11:57 | ERROR    | __main__:main - Получи токен у @BotFather и добавь в .env:
+2025-11-28 16:11:57 | ERROR    | __main__:main - TELEGRAM_TOKEN=ваш_токен
+2025-11-28 16:23:51 | INFO     | __main__:main - ==================================================
+2025-11-28 16:23:51 | INFO     | __main__:main - 🤖 TELEGRAM BOT ASSISTANT
+2025-11-28 16:23:51 | INFO     | __main__:main - ==================================================
+2025-11-28 16:23:51 | INFO     | __main__:main - 📋 Токен из settings: ПУСТО...
+2025-11-28 16:23:51 | ERROR    | __main__:main - ❌ TELEGRAM_TOKEN не указан в .env!
+2025-11-28 16:23:51 | ERROR    | __main__:main - Получи токен у @BotFather и добавь в .env:
+2025-11-28 16:23:51 | ERROR    | __main__:main - TELEGRAM_TOKEN=ваш_токен
+2025-11-28 16:34:48 | INFO     | __main__:main - ==================================================
+2025-11-28 16:34:48 | INFO     | __main__:main - 🤖 TELEGRAM BOT ASSISTANT
+2025-11-28 16:34:48 | INFO     | __main__:main - ==================================================
+2025-11-28 16:34:48 | INFO     | __main__:main - 📋 Токен: 8544930900:AAEpJQH_m...
+2025-11-28 16:34:48 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 16:34:48 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 16:34:48 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 16:34:49 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 16:34:49 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 16:34:49 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 16:34:56 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 16:34:56 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 16:34:56 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 16:34:56 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 16:34:57 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 16:35:04 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 16:35:04 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 16:35:04 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 16:35:04 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 16:35:04 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 16:35:04 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 16:35:04 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-28 16:35:04 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 16:35:04 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 16:35:08 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 16:35:08 | INFO     | __main__:main - 🔄 Начинаю получать сообщения...
+2025-11-28 16:35:26 | INFO     | __main__:handle_text - 📨 [5389007555] Как тебя зовут?...
+2025-11-28 16:35:26 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 5 чанков [top score=0.486, 266ms]
+2025-11-28 16:35:26 | INFO     | __main__:process_text_query - 📚 RAG: найдено 5 чанков
+2025-11-28 16:35:26 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:35:26 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:35:26 | WARNING  | apps.llm.service:generate - 📏 РАЗМЕР ПРОМПТА:
+2025-11-28 16:35:26 | WARNING  | apps.llm.service:generate -    Символов: 1175
+2025-11-28 16:35:26 | WARNING  | apps.llm.service:generate -    Слов: 162
+2025-11-28 16:35:26 | WARNING  | apps.llm.service:generate -    Токенов: 440
+2025-11-28 16:35:26 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:35:26 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:35:26 | WARNING  | apps.llm.service:generate - 🚀 Начало генерации (max_tokens=100)...
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate - ⏱️ ВРЕМЯ ГЕНЕРАЦИИ: 36442ms (36.4s)
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate - 📊 ИТОГОВАЯ СТАТИСТИКА:
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate -    Входных токенов: 440
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate -    Выходных токенов: 10
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate -    Время генерации: 36442ms
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate -    Общее время: 36451ms
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate -    Скорость: 0.27 токенов/сек
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:36:03 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:36:03 | INFO     | apps.llm.service:generate - LLM: 'Меня зовут Никита....' [440→10 tokens, 36451ms]
+2025-11-28 16:36:03 | ERROR    | apps.feedback.storage:save_dialog - Ошибка сохранения диалога: ОШИБКА:  неверный синтаксис для типа uuid: "tg_5389007555"
+LINE 3:                 WHERE session_id = 'tg_5389007555'
+                                           ^
+
+2025-11-28 16:36:03 | INFO     | __main__:process_text_query - ✅ Ответ: Меня зовут Никита....
+2025-11-28 16:40:58 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 16:40:58 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 16:40:58 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 16:40:58 | INFO     | __main__:main - 👋 Бот остановлен
+2025-11-28 16:40:58 | INFO     | __main__:<module> - 👋 Остановка по Ctrl+C
+2025-11-28 16:41:13 | INFO     | __main__:main - ==================================================
+2025-11-28 16:41:13 | INFO     | __main__:main - 🤖 TELEGRAM BOT ASSISTANT
+2025-11-28 16:41:13 | INFO     | __main__:main - ==================================================
+2025-11-28 16:41:13 | INFO     | __main__:main - 📋 Токен: 8544930900:AAEpJQH_m...
+2025-11-28 16:41:13 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 16:41:13 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 16:41:13 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 16:41:13 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 16:41:13 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 16:41:13 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 16:41:20 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 16:41:20 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 16:41:20 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 16:41:20 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 16:41:21 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 16:41:28 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 16:41:28 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 16:41:28 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 16:41:28 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 16:41:28 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 16:41:28 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 16:41:28 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-28 16:41:28 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 16:41:28 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 16:41:29 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 16:41:29 | INFO     | __main__:main - 🔄 Начинаю получать сообщения...
+2025-11-28 16:42:11 | INFO     | __main__:handle_text - 📨 [5389007555] что ты можешь?...
+2025-11-28 16:42:11 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 5 чанков [top score=0.569, 256ms]
+2025-11-28 16:42:11 | INFO     | __main__:process_text_query - 📚 RAG: найдено 5 чанков
+2025-11-28 16:42:11 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:42:11 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:42:11 | WARNING  | apps.llm.service:generate - 📏 РАЗМЕР ПРОМПТА:
+2025-11-28 16:42:11 | WARNING  | apps.llm.service:generate -    Символов: 1124
+2025-11-28 16:42:11 | WARNING  | apps.llm.service:generate -    Слов: 158
+2025-11-28 16:42:11 | WARNING  | apps.llm.service:generate -    Токенов: 420
+2025-11-28 16:42:11 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:42:11 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:42:11 | WARNING  | apps.llm.service:generate - 🚀 Начало генерации (max_tokens=100)...
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate - ⏱️ ВРЕМЯ ГЕНЕРАЦИИ: 56911ms (56.9s)
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate - 📊 ИТОГОВАЯ СТАТИСТИКА:
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate -    Входных токенов: 420
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate -    Выходных токенов: 49
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate -    Время генерации: 56911ms
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate -    Общее время: 56927ms
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate -    Скорость: 0.86 токенов/сек
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-28 16:43:08 | WARNING  | apps.llm.service:generate - 
+2025-11-28 16:43:08 | INFO     | apps.llm.service:generate - LLM: 'Я могу распознавать русскую речь, умно отвечать на...' [420→49 tokens, 56927ms]
+2025-11-28 16:43:08 | ERROR    | apps.feedback.storage:save_dialog - Ошибка сохранения диалога: ОШИБКА:  неверный синтаксис для типа uuid: "tg_5389007555"
+LINE 3:                 WHERE session_id = 'tg_5389007555'
+                                           ^
+
+2025-11-28 16:43:08 | INFO     | __main__:process_text_query - ✅ Ответ: Я могу распознавать русскую речь, умно отвечать на...
+2025-11-28 17:02:14 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 17:02:14 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 17:02:14 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 17:02:14 | INFO     | __main__:main - 👋 Бот остановлен
+2025-11-28 17:02:14 | INFO     | __main__:<module> - 👋 Остановка по Ctrl+C
+2025-11-28 17:13:13 | INFO     | __main__:main - ==================================================
+2025-11-28 17:13:13 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 17:13:13 | INFO     | __main__:main - ==================================================
+2025-11-28 17:13:13 | INFO     | __main__:main - 📋 Токен: 8544930900:AAEpJQH_m...
+2025-11-28 17:13:13 | INFO     | __main__:main - 👑 Админы: [5389007555, 123456789]
+2025-11-28 17:13:13 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 17:13:13 | ERROR    | __main__:init_services - ❌ Ошибка инициализации: while scanning a simple key
+  in "configs/models.yaml", line 71, column 3
+could not find expected ':'
+  in "configs/models.yaml", line 73, column 3
+2025-11-28 17:13:13 | ERROR    | __main__:<module> - Критическая ошибка: while scanning a simple key
+  in "configs/models.yaml", line 71, column 3
+could not find expected ':'
+  in "configs/models.yaml", line 73, column 3
+2025-11-28 17:15:56 | INFO     | __main__:main - ==================================================
+2025-11-28 17:15:56 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 17:15:56 | INFO     | __main__:main - ==================================================
+2025-11-28 17:15:56 | INFO     | __main__:main - 📋 Токен: 8544930900:AAEpJQH_m...
+2025-11-28 17:15:56 | INFO     | __main__:main - 👑 Админы: [5389007555, 123456789]
+2025-11-28 17:15:56 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 17:15:56 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 17:15:56 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 17:15:57 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 17:15:57 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 17:15:57 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 17:16:05 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 17:16:05 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 17:16:05 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 17:16:05 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 17:16:05 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 17:16:14 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 17:16:14 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 17:16:14 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 17:16:14 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 17:16:14 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 17:16:14 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 17:16:14 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-28 17:16:15 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 17:16:15 | INFO     | apps.llm.service:set_history_loader - ✅ History loader установлен
+2025-11-28 17:16:15 | INFO     | __main__:init_services - 🧠 История диалогов подключена к LLM
+2025-11-28 17:16:15 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 17:16:15 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 17:16:15 | INFO     | __main__:main - 🔄 Начинаю получать сообщения...
+2025-11-28 17:16:29 | INFO     | __main__:handle_text - 📨 [5389007555] привет...
+2025-11-28 17:16:29 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'привет...'
+2025-11-28 17:16:29 | ERROR    | apps.feedback.storage:get_dialog_history - Ошибка получения истории: ОШИБКА:  неверный синтаксис для типа uuid: "tg_5389007555"
+LINE 8:                 WHERE session_id = 'tg_5389007555'
+                                           ^
+
+2025-11-28 17:17:07 | INFO     | apps.llm.service:generate - LLM: 'Привет! Рада тебя видеть. Как сегодня дела? Чем мо...' [306→38 tokens, 37970ms]
+2025-11-28 17:17:07 | ERROR    | apps.feedback.storage:save_dialog - Ошибка сохранения диалога: ОШИБКА:  текущая транзакция прервана, команды до конца блока транзакции игнорируются
+
+2025-11-28 17:17:07 | INFO     | __main__:process_text_query - ✅ Ответ: Привет! Рада тебя видеть. Как сегодня дела? Чем мо...
+2025-11-28 17:18:09 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 17:18:09 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 17:18:09 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 17:18:09 | INFO     | __main__:main - 👋 Бот остановлен
+2025-11-28 17:18:09 | INFO     | __main__:<module> - 👋 Остановка по Ctrl+C
+2025-11-28 17:18:29 | INFO     | __main__:main - ==================================================
+2025-11-28 17:18:29 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 17:18:29 | INFO     | __main__:main - ==================================================
+2025-11-28 17:18:29 | INFO     | __main__:main - 📋 Токен: 8544930900:AAEpJQH_m...
+2025-11-28 17:18:29 | INFO     | __main__:main - 👑 Админы: [5389007555]
+2025-11-28 17:18:29 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 17:18:29 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 17:18:29 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 17:18:30 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 17:18:30 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 17:18:30 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 17:18:37 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 17:18:38 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 17:18:38 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 17:18:38 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 17:18:38 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 17:18:46 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 17:18:46 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 17:18:46 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 17:18:46 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 17:18:46 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 17:18:46 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 17:18:46 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/multibot_assistant
+2025-11-28 17:18:46 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 17:18:47 | INFO     | apps.llm.service:set_history_loader - ✅ History loader установлен
+2025-11-28 17:18:47 | INFO     | __main__:init_services - 🧠 История диалогов подключена к LLM
+2025-11-28 17:18:47 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 17:18:47 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 17:18:47 | INFO     | __main__:main - 🔄 Начинаю получать сообщения...
+2025-11-28 17:19:00 | INFO     | __main__:handle_text - 📨 [5389007555] привет!...
+2025-11-28 17:19:01 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'привет!...'
+2025-11-28 17:19:39 | INFO     | apps.llm.service:generate - LLM: 'Привет! Рада тебя видеть. Как сегодня дела? Чем мо...' [306→34 tokens, 38110ms]
+2025-11-28 17:19:39 | INFO     | __main__:process_text_query - ✅ Ответ: Привет! Рада тебя видеть. Как сегодня дела? Чем мо...
+2025-11-28 17:19:58 | INFO     | __main__:handle_text - 📨 [5389007555] кто ты?...
+2025-11-28 17:19:58 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'кто ты?...'
+2025-11-28 17:20:27 | INFO     | apps.llm.service:generate - LLM: 'Я опытный консультант по мультинумерологии. Могу п...' [370→100 tokens, 28650ms]
+2025-11-28 17:20:27 | INFO     | __main__:process_text_query - ✅ Ответ: Я опытный консультант по мультинумерологии. Могу п...
+2025-11-28 17:39:18 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 17:39:18 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 17:39:18 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 17:39:18 | INFO     | __main__:main - 👋 Бот остановлен
+2025-11-28 17:39:18 | INFO     | __main__:<module> - 👋 Остановка по Ctrl+C
+2025-11-28 17:40:09 | INFO     | __main__:main - ==================================================
+2025-11-28 17:40:09 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 17:40:09 | INFO     | __main__:main - ==================================================
+2025-11-28 17:40:09 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 17:40:09 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 17:40:09 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 17:40:11 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 17:40:11 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 17:40:11 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 17:40:24 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 17:40:25 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 17:40:25 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 17:40:25 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 17:40:25 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 17:40:46 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 17:40:46 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 17:40:46 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 17:40:46 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 17:40:46 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 17:40:46 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 17:40:46 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/multibot_assistant
+2025-11-28 17:40:46 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 17:40:46 | INFO     | apps.llm.service:set_history_loader - ✅ History loader установлен
+2025-11-28 17:40:46 | INFO     | __main__:init_services - 🧠 История диалогов подключена к LLM
+2025-11-28 17:40:46 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 17:40:46 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 17:40:46 | INFO     | __main__:main - 🔄 Получаю сообщения...
+2025-11-28 17:41:12 | INFO     | __main__:handle_text - 📨 [5389007555] привет!...
+2025-11-28 17:41:13 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'привет!...'
+2025-11-28 17:41:13 | INFO     | apps.llm.service:_load_history_from_db - 📜 Загружена история из БД: 4 сообщений для tg_5389007555
+2025-11-28 17:42:23 | INFO     | apps.llm.service:generate - LLM: 'Привет! Я опытный консультант по мультинумерологии...' [501→50 tokens, 69783ms]
+2025-11-28 17:42:23 | INFO     | __main__:process_text_query - ✅ Ответ: Привет! Я опытный консультант по мультинумерологии...
+2025-11-28 18:20:20 | INFO     | __main__:handle_text - 📨 [5389007555] Как дела?...
+2025-11-28 18:20:21 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Как дела?...'
+2025-11-28 18:21:17 | INFO     | apps.llm.service:generate - LLM: 'Здравствуй! Дела у меня замечательные. Всегда рада...' [580→92 tokens, 56584ms]
+2025-11-28 18:21:17 | INFO     | __main__:process_text_query - ✅ Ответ: Здравствуй! Дела у меня замечательные. Всегда рада...
+2025-11-28 19:00:16 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 19:00:16 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 19:00:16 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 19:00:16 | INFO     | __main__:<module> - 👋 Остановка
+2025-11-28 19:32:19 | INFO     | __main__:main - ==================================================
+2025-11-28 19:32:19 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 19:32:19 | INFO     | __main__:main - ==================================================
+2025-11-28 19:32:19 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 19:32:20 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 19:32:20 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 19:32:23 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 19:32:23 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 19:32:23 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 19:32:54 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 19:32:54 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 19:32:54 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 19:32:54 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 19:32:56 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 19:33:41 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 19:33:41 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 19:33:41 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 19:33:41 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 19:33:41 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 19:33:41 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 19:33:41 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/multibot_assistant
+2025-11-28 19:33:41 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 19:33:41 | INFO     | apps.llm.service:set_history_loader - ✅ History loader установлен
+2025-11-28 19:33:41 | INFO     | __main__:init_services - 🧠 История диалогов подключена к LLM
+2025-11-28 19:33:41 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 19:33:42 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 19:33:42 | INFO     | __main__:main - 🔄 Получаю сообщения...
+2025-11-28 19:36:15 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 19:36:15 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 19:36:15 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 19:36:15 | INFO     | __main__:<module> - 👋 Остановка
+2025-11-28 19:37:19 | INFO     | __main__:main - ==================================================
+2025-11-28 19:37:19 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 19:37:19 | INFO     | __main__:main - ==================================================
+2025-11-28 19:37:19 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 19:37:19 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 19:37:19 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 19:37:21 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 19:37:21 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 19:37:21 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 19:37:42 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 19:37:42 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 19:37:42 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 19:37:42 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 19:37:44 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 19:38:23 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 19:38:23 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 19:38:23 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 19:38:23 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 19:38:23 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 19:38:23 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 19:38:23 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/multibot_assistant
+2025-11-28 19:38:23 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 19:38:23 | INFO     | apps.llm.service:set_history_loader - ✅ History loader установлен
+2025-11-28 19:38:23 | INFO     | __main__:init_services - 🧠 История диалогов подключена к LLM
+2025-11-28 19:38:23 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 19:38:23 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 19:38:23 | INFO     | __main__:main - 🔄 Получаю сообщения...
+2025-11-28 19:39:38 | INFO     | apps.feedback.storage:save_document - Документ 1: bot_instructions.txt
+2025-11-28 19:39:38 | INFO     | apps.rag.retriever:index_document - Индексация документа: data/raw\f006ffa4-1d39-4cf0-a4b1-b648d1dc0587_bot_instructions.txt
+2025-11-28 19:39:38 | INFO     | apps.rag.chunker:split_text - Текст разбит на 16 чанков (метод: semantic)
+2025-11-28 19:39:38 | INFO     | apps.rag.retriever:index_document - Создано 16 чанков
+2025-11-28 19:39:54 | INFO     | apps.rag.embedder:embed_batch - Создано 16 эмбеддингов [16590ms, ~1036.9ms/текст]
+2025-11-28 19:39:55 | SUCCESS  | apps.rag.retriever:index_document - ✓ Документ проиндексирован: 16 чанков
+2025-11-28 19:40:10 | INFO     | __main__:handle_text - 📨 [5389007555] кто ты?...
+2025-11-28 19:40:11 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 5 чанков [top score=0.579, 682ms]
+2025-11-28 19:40:11 | INFO     | __main__:process_text_query - 📚 RAG: найдено 5 чанков
+2025-11-28 19:40:11 | INFO     | apps.llm.service:_load_history_from_db - 📜 Загружена история из БД: 8 сообщений для tg_5389007555
+2025-11-28 19:44:49 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 19:44:49 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 19:44:49 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 19:44:49 | INFO     | __main__:<module> - 👋 Остановка
+2025-11-28 19:47:10 | INFO     | __main__:main - ==================================================
+2025-11-28 19:47:10 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 19:47:10 | INFO     | __main__:main - ==================================================
+2025-11-28 19:47:10 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 19:47:10 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 19:47:10 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 19:47:14 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 19:47:14 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 19:47:14 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 19:47:40 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 19:47:41 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 19:47:41 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 19:47:41 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 19:47:42 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 19:48:23 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 19:48:23 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 19:48:23 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 19:48:23 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 19:48:23 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 19:48:23 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 19:48:23 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/multibot_assistant
+2025-11-28 19:48:23 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 19:48:23 | INFO     | apps.llm.service:set_history_loader - ✅ History loader установлен
+2025-11-28 19:48:23 | INFO     | __main__:init_services - 🧠 История диалогов подключена к LLM
+2025-11-28 19:48:23 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 19:48:24 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 19:48:24 | INFO     | __main__:main - 🔄 Получаю сообщения...
+2025-11-28 19:49:56 | INFO     | __main__:handle_text - 📨 [5389007555] кто ты?...
+2025-11-28 19:49:56 | INFO     | apps.rag.retriever:retrieve - 💾 RAG из Redis: 'кто ты?...'
+2025-11-28 19:49:56 | INFO     | __main__:process_text_query - 📚 RAG: найдено 5 чанков
+2025-11-28 19:49:56 | INFO     | apps.llm.service:_load_history_from_db - 📜 Загружена история из БД: 8 сообщений для tg_5389007555
+2025-11-28 19:54:31 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 19:54:31 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 19:54:31 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 19:54:31 | INFO     | __main__:<module> - 👋 Остановка
+2025-11-28 19:55:37 | INFO     | __main__:main - ==================================================
+2025-11-28 19:55:37 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 19:55:37 | INFO     | __main__:main - ==================================================
+2025-11-28 19:55:37 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 19:55:37 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 19:55:37 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 19:55:40 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 19:55:40 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 19:55:40 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 19:56:06 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 19:56:07 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 19:56:07 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 19:56:07 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 19:56:08 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 19:56:46 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 19:56:46 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 19:56:46 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 19:56:46 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 19:56:46 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 19:56:46 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 19:56:46 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/multibot_assistant
+2025-11-28 19:56:46 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 19:56:46 | INFO     | apps.llm.service:set_history_loader - ✅ History loader установлен
+2025-11-28 19:56:46 | INFO     | __main__:init_services - 🧠 История диалогов подключена к LLM
+2025-11-28 19:56:46 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 19:56:47 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 19:56:47 | INFO     | __main__:main - 🔄 Получаю сообщения...
+2025-11-28 19:56:55 | INFO     | __main__:handle_text - 📨 [5389007555] кто ты?...
+2025-11-28 19:56:56 | INFO     | apps.rag.retriever:retrieve - 💾 RAG из Redis: 'кто ты?...'
+2025-11-28 19:56:56 | INFO     | __main__:process_text_query - 📚 RAG: найдено 5 чанков
+2025-11-28 19:56:56 | INFO     | apps.llm.service:_load_history_from_db - 📜 Загружена история из БД: 8 сообщений для tg_5389007555
+2025-11-28 20:00:19 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 20:00:19 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 20:00:19 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 20:00:19 | INFO     | __main__:<module> - 👋 Остановка
+2025-11-28 20:02:29 | INFO     | __main__:main - ==================================================
+2025-11-28 20:02:29 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 20:02:29 | INFO     | __main__:main - ==================================================
+2025-11-28 20:02:29 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 20:02:29 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 20:02:29 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 20:02:32 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 20:02:32 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 20:02:32 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 20:02:58 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 20:02:58 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 20:02:58 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 20:02:58 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 20:03:00 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 20:03:38 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 20:03:38 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 20:03:38 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 20:03:38 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 20:03:38 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 20:03:38 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 20:03:38 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/multibot_assistant
+2025-11-28 20:03:38 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 20:03:38 | INFO     | __main__:init_services - 🧠 LLM готов (история только в RAM)
+2025-11-28 20:03:38 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 20:03:39 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 20:03:39 | INFO     | __main__:main - 🔄 Получаю сообщения...
+2025-11-28 20:05:26 | INFO     | __main__:handle_text - 📨 [5389007555] кто ты?...
+2025-11-28 20:05:26 | INFO     | apps.rag.retriever:retrieve - 💾 RAG из Redis: 'кто ты?...'
+2025-11-28 20:05:26 | INFO     | __main__:process_text_query - 📚 RAG: найдено 5 чанков
+2025-11-28 20:08:27 | INFO     | apps.llm.service:generate - LLM: 'Я — опытный консультант по Мультинумерологии. Помо...' [383→59 tokens, 180630ms]
+2025-11-28 20:08:27 | INFO     | __main__:process_text_query - ✅ Ответ: Я — опытный консультант по Мультинумерологии. Помо...
+2025-11-28 20:09:02 | INFO     | __main__:handle_text - 📨 [5389007555] давай моя дата 160201...
+2025-11-28 20:09:03 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 2 чанков [top score=0.631, 1121ms]
+2025-11-28 20:09:03 | INFO     | __main__:process_text_query - 📚 RAG: найдено 2 чанков
+2025-11-28 20:11:23 | INFO     | apps.llm.service:generate - LLM: 'Ваша точка роста — 8. Это число указывает на вашу ...' [425→42 tokens, 139815ms]
+2025-11-28 20:11:23 | INFO     | __main__:process_text_query - ✅ Ответ: Ваша точка роста — 8. Это число указывает на вашу ...
+2025-11-28 20:14:36 | INFO     | __main__:handle_text - 📨 [5389007555] пересчитай мою точку роста дата 16 02 2001...
+2025-11-28 20:14:37 | INFO     | __main__:process_text_query - 🔢 Нумерология: расчёт для 16.02.2001
+2025-11-28 20:14:54 | INFO     | __main__:handle_text - 📨 [5389007555] 16 02 01...
+2025-11-28 20:14:55 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 2 чанков [top score=0.586, 835ms]
+2025-11-28 20:14:55 | INFO     | __main__:process_text_query - 📚 RAG: найдено 2 чанков
+2025-11-28 20:17:43 | INFO     | apps.llm.service:generate - LLM: 'Ваша дата рождения — 16 февраля 2001 года. Число в...' [482→62 tokens, 167937ms]
+2025-11-28 20:17:43 | INFO     | __main__:process_text_query - ✅ Ответ: Ваша дата рождения — 16 февраля 2001 года. Число в...
+2025-11-28 20:19:03 | INFO     | apps.feedback.storage:save_correction - ✅ Коррекция 1 сохранена для диалога 8
+2025-11-28 20:28:00 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 20:28:00 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 20:28:00 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 20:28:00 | INFO     | __main__:<module> - 👋 Остановка
+2025-11-28 20:30:10 | INFO     | __main__:main - ==================================================
+2025-11-28 20:30:10 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 20:30:10 | INFO     | __main__:main - ==================================================
+2025-11-28 20:30:10 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 20:30:10 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 20:30:10 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 20:30:13 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 20:30:13 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 20:30:13 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 20:30:41 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 20:30:42 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 20:30:42 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 20:30:42 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 20:30:43 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 20:31:24 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 20:31:24 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 20:31:24 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 20:31:24 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 20:31:24 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 20:31:24 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 20:31:24 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/multibot_assistant
+2025-11-28 20:31:24 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 20:31:24 | INFO     | apps.llm.service:set_history_loader - ✅ History loader установлен
+2025-11-28 20:31:24 | INFO     | __main__:init_services - 🧠 История диалогов подключена к LLM (лимит: 2)
+2025-11-28 20:31:24 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 20:31:25 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 20:31:25 | INFO     | __main__:main - 🔄 Получаю сообщения...
+2025-11-28 20:59:21 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 20:59:21 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 20:59:21 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 20:59:21 | INFO     | __main__:<module> - 👋 Остановка
+2025-11-28 21:00:15 | INFO     | __main__:main - ==================================================
+2025-11-28 21:00:15 | INFO     | __main__:main - 🔮 МУЛЬТИНУМЕРОЛОГИЯ БОТ
+2025-11-28 21:00:15 | INFO     | __main__:main - ==================================================
+2025-11-28 21:00:15 | INFO     | __main__:init_services - 🚀 Инициализация сервисов...
+2025-11-28 21:00:15 | INFO     | __main__:init_services - 🎤 Загрузка ASR (Whisper)...
+2025-11-28 21:00:15 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 21:00:18 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 21:00:18 | INFO     | __main__:init_services - 🧠 Загрузка LLM...
+2025-11-28 21:00:18 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 21:00:43 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 21:00:44 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 21:00:44 | INFO     | __main__:init_services - 📚 Загрузка RAG...
+2025-11-28 21:00:44 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 21:00:46 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 21:01:25 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 21:01:25 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 21:01:26 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-28 21:01:26 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-28 21:01:26 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-28 21:01:26 | INFO     | __main__:init_services - 💾 Подключение к PostgreSQL...
+2025-11-28 21:01:26 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/multibot_assistant
+2025-11-28 21:01:26 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-28 21:01:26 | INFO     | apps.llm.service:set_history_loader - ✅ History loader установлен
+2025-11-28 21:01:26 | INFO     | __main__:init_services - 🧠 История диалогов подключена к LLM (лимит: 2)
+2025-11-28 21:01:26 | SUCCESS  | __main__:init_services - ✅ Все сервисы инициализированы!
+2025-11-28 21:01:26 | SUCCESS  | __main__:main - ✅ Бот запущен: @MULTIBOTAIBOT
+2025-11-28 21:01:26 | INFO     | __main__:main - 🔄 Получаю сообщения...
+2025-11-28 21:03:16 | INFO     | apps.feedback.storage:save_document - Документ 2: bandyukov-books.prompt.txt
+2025-11-28 21:03:16 | INFO     | apps.rag.retriever:index_document - Индексация документа: data/raw\faf330f9-9f08-4c77-986e-c5640500530f_bandyukov-books.prompt.txt
+2025-11-28 21:03:16 | INFO     | apps.rag.chunker:split_text - Текст разбит на 40 чанков (метод: semantic)
+2025-11-28 21:03:16 | INFO     | apps.rag.retriever:index_document - Создано 40 чанков
+2025-11-28 21:03:55 | INFO     | apps.rag.embedder:embed_batch - Создано 40 эмбеддингов [39015ms, ~975.4ms/текст]
+2025-11-28 21:03:56 | SUCCESS  | apps.rag.retriever:index_document - ✓ Документ проиндексирован: 40 чанков
+2025-11-28 21:04:17 | INFO     | __main__:handle_text - 📨 [5389007555] расскажи какие есть книги у бандюкова...
+2025-11-28 21:04:18 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 2 чанков [top score=0.669, 815ms]
+2025-11-28 21:04:18 | INFO     | __main__:process_text_query - 📚 RAG: найдено 2 чанков
+2025-11-28 21:04:18 | INFO     | apps.llm.service:_load_history_from_db - 📜 Загружена история из БД: 4 сообщений для tg_5389007555
+2025-11-28 21:07:57 | INFO     | apps.llm.service:generate - LLM: 'Сергей Бандюков написал несколько книг по многомер...' [527→80 tokens, 219717ms]
+2025-11-28 21:07:57 | INFO     | __main__:process_text_query - ✅ Ответ: Сергей Бандюков написал несколько книг по многомер...
+2025-11-28 21:17:00 | INFO     | apps.feedback.storage:save_document - Документ 3: metacube-multinumerology.prompt.txt
+2025-11-28 21:17:00 | INFO     | apps.rag.retriever:index_document - Индексация документа: data/raw\e915c09f-e6b1-4887-ab99-402bcda6bbd7_metacube-multinumerology.prompt.txt
+2025-11-28 21:17:00 | INFO     | apps.rag.chunker:split_text - Текст разбит на 193 чанков (метод: semantic)
+2025-11-28 21:17:00 | INFO     | apps.rag.retriever:index_document - Создано 193 чанков
+2025-11-28 21:19:36 | INFO     | apps.rag.embedder:embed_batch - Создано 193 эмбеддингов [155885ms, ~807.7ms/текст]
+2025-11-28 21:19:38 | SUCCESS  | apps.rag.retriever:index_document - ✓ Документ проиндексирован: 193 чанков
+2025-11-28 21:21:30 | INFO     | __main__:handle_text - 📨 [5389007555] что такое мультинумерология...
+2025-11-28 21:21:31 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 2 чанков [top score=0.616, 772ms]
+2025-11-28 21:21:31 | INFO     | __main__:process_text_query - 📚 RAG: найдено 2 чанков
+2025-11-28 21:24:21 | INFO     | apps.llm.service:generate - LLM: 'Мультинумерология — это метод анализа, который исп...' [459→100 tokens, 170632ms]
+2025-11-28 21:24:21 | INFO     | __main__:process_text_query - ✅ Ответ: Мультинумерология — это метод анализа, который исп...
+2025-11-28 21:43:17 | INFO     | __main__:shutdown_services - Остановка сервисов...
+2025-11-28 21:43:17 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-28 21:43:17 | INFO     | __main__:shutdown_services - 👋 Сервисы остановлены
+2025-11-28 21:43:17 | INFO     | __main__:<module> - 👋 Остановка

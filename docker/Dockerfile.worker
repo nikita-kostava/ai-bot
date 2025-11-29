@@ -1,0 +1,38 @@
+FROM nvidia/cuda:12.1.0-cudnn8-devel-ubuntu22.04
+
+# Установка Python и системных зависимостей
+RUN apt-get update && apt-get install -y \
+    python3.10 \
+    python3-pip \
+    python3-dev \
+    git \
+    curl \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+# Рабочая директория
+WORKDIR /app
+
+# Копирование файлов зависимостей
+COPY requirements.txt .
+COPY pyproject.toml .
+
+# Установка Python зависимостей
+RUN pip3 install --no-cache-dir --upgrade pip setuptools wheel
+RUN pip3 install --no-cache-dir -r requirements.txt
+
+# Копирование кода приложения
+COPY apps/ /app/apps/
+COPY scripts/ /app/scripts/
+COPY configs/ /app/configs/
+COPY services/ /app/services/
+
+# Создание необходимых директорий
+RUN mkdir -p /app/data /app/logs /app/models
+
+# Переменные окружения
+ENV PYTHONPATH=/app
+ENV PYTHONUNBUFFERED=1
+
+# Запуск планировщика задач
+CMD ["python3", "-m", "services.sched.scheduler"]

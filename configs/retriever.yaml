@@ -1,0 +1,64 @@
+# ============================================
+# ОПТИМИЗАЦИЯ ДЛЯ СКОРОСТИ - МАЛЕНЬКИЕ ЧАНКИ
+# ============================================
+
+qdrant:
+  url: "http://localhost:6333"
+  collection_name: "documents"
+  
+  collection:
+    vector_size: 1024
+    distance: "Cosine"
+    
+    hnsw_config:
+      m: 16
+      ef_construct: 100
+      ef: 48  # ← Ещё быстрее поиск
+
+# КРИТИЧНО! МАЛЕНЬКИЕ ЧАНКИ
+chunking:
+  method: "semantic"
+  chunk_size: 150  # ← 600 → 150 (в 4 раза меньше!)
+  chunk_overlap: 30  # ← 20% от chunk_size
+  min_chunk_size: 50  # Минимум
+  
+  separators:
+    - "\n\n"
+    - "\n"
+    - ". "
+    - "! "
+    - "? "
+    - "; "
+
+# БОЛЬШЕ ЧАНКОВ = ЛУЧШЕ ПОКРЫТИЕ
+retrieval:
+  top_k: 5  # ← 3 → 5 (больше маленьких чанков)
+  similarity_threshold: 0.30  # ← Ниже порог (больше результатов)
+  
+  mmr:
+    enabled: true
+    lambda_mult: 0.7  # Больше релевантности
+    fetch_k: 15  # Для MMR берём в 3 раза больше
+
+# ЛИМИТ ИТОГОВОГО КОНТЕКСТА
+context:
+  max_length: 800  # ← Жёсткий лимит символов
+  max_chunks: 5  # ← Максимум чанков
+  
+  # Минимальный шаблон
+  template: |
+    {chunks}
+  
+  chunk_separator: "\n"  # Просто перенос строки
+  include_sources: false  # БЕЗ источников (экономия)
+
+# Кэш
+cache:
+  enabled: true
+  max_size: 300
+
+# Фильтрация
+filtering:
+  min_chunk_length: 50
+  remove_duplicates: true
+  duplicate_threshold: 0.95  # Строже

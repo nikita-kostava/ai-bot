@@ -1,0 +1,164 @@
+version: '3.8'
+
+services:
+  # PostgreSQL для хранения логов и метаданных
+  postgres:
+    image: postgres:16-alpine
+    container_name: va_postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-voice_assistant}
+      POSTGRES_USER: ${POSTGRES_USER:-assistant}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./services/db/schema.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-assistant}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - va_network
+
+  # Qdrant векторная база данных
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: va_qdrant
+    volumes:
+      - qdrant_data:/qdrant/storage
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    environment:
+      QDRANT__SERVICE__GRPC_PORT: 6334
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:6333/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - va_network
+
+  # API сервер
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.api
+    container_name: va_api
+    env_file:
+      - ../.env
+    ports:
+      - "${APP_PORT:-8080}:8080"
+    volumes:
+      - ../data:/app/data
+      - ../models:/app/models
+      - ../logs:/app/logs
+      - ../configs:/app/configs:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_healthy
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    networks:
+      - va_network
+    restart: unless-stopped
+
+  # Telegram бот (опционально)
+  bot:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.bot
+    container_name: va_bot
+    env_file:
+      - ../.env
+    volumes:
+      - ../data:/app/data
+      - ../logs:/app/logs
+      - ../configs:/app/configs:ro
+    depends_on:
+      - api
+    networks:
+      - va_network
+    restart: unless-stopped
+    profiles:
+      - bot
+
+  # Worker для фоновых задач (обучение, обработка данных)
+  worker:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.worker
+    container_name: va_worker
+    env_file:
+      - ../.env
+    volumes:
+      - ../data:/app/data
+      - ../models:/app/models
+      - ../logs:/app/logs
+      - ../configs:/app/configs:ro
+    depends_on:
+      - postgres
+      - qdrant
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    networks:
+      - va_network
+    restart: unless-stopped
+    profiles:
+      - training
+
+  # Админ-панель (опционально)
+  admin:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.api
+    container_name: va_admin
+    command: ["python", "-m", "apps.admin.main"]
+    env_file:
+      - ../.env
+    environment:
+      - APP_PORT=8081
+    ports:
+      - "8081:8081"
+    volumes:
+      - ../data:/app/data
+      - ../logs:/app/logs
+      - ../configs:/app/configs:ro
+    depends_on:
+      - postgres
+      - qdrant
+    networks:
+      - va_network
+    restart: unless-stopped
+    profiles:
+      - admin
+
+volumes:
+  postgres_data:
+    driver: local
+  qdrant_data:
+    driver: local
+
+networks:
+  va_network:
+    driver: bridge

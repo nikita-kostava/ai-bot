@@ -1,0 +1,56 @@
+app:
+  name: "Voice Assistant"
+  version: "0.1.0"
+  host: "0.0.0.0"
+  port: 8080
+  debug: false
+  
+api:
+  prefix: "/api/v1"
+  cors_origins:
+    - "http://localhost:3000"
+    - "http://localhost:8080"
+  max_upload_size_mb: 10
+  rate_limit:
+    enabled: true
+    requests_per_minute: 30
+    burst: 10
+
+logging:
+  level: "INFO"
+  format: "<green>{time:YYYY-MM-DD HH:mm:ss}</green> | <level>{level: <8}</level> | <cyan>{name}</cyan>:<cyan>{function}</cyan> - <level>{message}</level>"
+  log_to_file: true
+  log_file: "./logs/app.log"
+  rotation: "500 MB"
+  retention: "30 days"
+
+session:
+  max_history_length: 20
+  session_timeout_minutes: 60
+  summarization_threshold: 15
+
+features:
+  enable_asr: true
+  enable_tts: true
+  enable_rag: true
+  enable_feedback: true
+  enable_training: false  # Включить после первого сбора данных
+  enable_telegram_bot: false
+
+security:
+  require_auth: false
+  admin_tokens: []
+  allowed_file_types:
+    - "audio/ogg"
+    - "audio/wav"
+    - "audio/mpeg"
+    - "audio/webm"
+    - "text/plain"
+    - "application/pdf"
+    - "text/html"
+
+performance:
+  asr_workers: 2
+  llm_workers: 1
+  tts_workers: 2
+  max_concurrent_requests: 10

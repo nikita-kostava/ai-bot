@@ -1,0 +1,1731 @@
+2025-11-11 10:56:55 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 10:56:55 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 10:56:55 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:03:17 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cuda
+2025-11-11 11:03:17 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:03:17 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: Модель не найдена: ./models/qwen-2.5-7b-instruct.gguf
+2025-11-11 11:04:30 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:04:30 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:04:30 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:04:35 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cuda
+2025-11-11 11:04:35 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:04:35 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:04:36 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:04:36 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:04:36 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:04:36 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:07:54 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cuda
+2025-11-11 11:07:54 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:07:54 | INFO     | apps.rag.retriever:_ensure_collection - Создание коллекции: documents
+2025-11-11 11:07:54 | SUCCESS  | apps.rag.retriever:_ensure_collection - ✓ Коллекция documents создана
+2025-11-11 11:07:54 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:07:54 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:07:54 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:08:11 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: Weights only load failed. This file can still be loaded, to do so you have two options, [1mdo those steps only if you trust the source of the checkpoint[0m. 
+	(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+	(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.
+	WeightsUnpickler error: Unsupported global: GLOBAL TTS.tts.configs.xtts_config.XttsConfig was not an allowed global by default. Please use `torch.serialization.add_safe_globals([TTS.tts.configs.xtts_config.XttsConfig])` or the `torch.serialization.safe_globals([TTS.tts.configs.xtts_config.XttsConfig])` context manager to allowlist this global if you trust this class/function.
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+2025-11-11 11:11:18 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:11:18 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:11:18 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:11:23 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cuda
+2025-11-11 11:11:23 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:11:23 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:11:24 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:11:24 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:11:24 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:11:24 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:11:29 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cuda
+2025-11-11 11:11:29 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:11:29 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:11:29 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:11:29 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:11:29 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:11:45 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: Weights only load failed. This file can still be loaded, to do so you have two options, [1mdo those steps only if you trust the source of the checkpoint[0m. 
+	(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+	(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.
+	WeightsUnpickler error: Unsupported global: GLOBAL TTS.tts.models.xtts.XttsAudioConfig was not an allowed global by default. Please use `torch.serialization.add_safe_globals([TTS.tts.models.xtts.XttsAudioConfig])` or the `torch.serialization.safe_globals([TTS.tts.models.xtts.XttsAudioConfig])` context manager to allowlist this global if you trust this class/function.
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+2025-11-11 11:13:01 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:13:01 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:13:01 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:13:05 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cuda
+2025-11-11 11:13:05 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:13:05 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:13:06 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:13:06 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:13:06 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:13:06 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:13:12 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cuda
+2025-11-11 11:13:12 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:13:12 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:13:12 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:13:12 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:13:12 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:13:28 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: Weights only load failed. This file can still be loaded, to do so you have two options, [1mdo those steps only if you trust the source of the checkpoint[0m. 
+	(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+	(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.
+	WeightsUnpickler error: Unsupported global: GLOBAL TTS.tts.models.xtts.XttsAudioConfig was not an allowed global by default. Please use `torch.serialization.add_safe_globals([TTS.tts.models.xtts.XttsAudioConfig])` or the `torch.serialization.safe_globals([TTS.tts.models.xtts.XttsAudioConfig])` context manager to allowlist this global if you trust this class/function.
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+2025-11-11 11:14:45 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:14:45 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:14:45 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:14:50 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cuda
+2025-11-11 11:14:50 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:14:50 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:14:51 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:14:51 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:14:51 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:14:51 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:14:56 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cuda
+2025-11-11 11:14:56 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:14:56 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:14:56 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:14:56 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:14:56 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:14:58 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:15:11 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: Weights only load failed. This file can still be loaded, to do so you have two options, [1mdo those steps only if you trust the source of the checkpoint[0m. 
+	(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+	(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.
+	WeightsUnpickler error: Unsupported global: GLOBAL TTS.config.shared_configs.BaseDatasetConfig was not an allowed global by default. Please use `torch.serialization.add_safe_globals([TTS.config.shared_configs.BaseDatasetConfig])` or the `torch.serialization.safe_globals([TTS.config.shared_configs.BaseDatasetConfig])` context manager to allowlist this global if you trust this class/function.
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+2025-11-11 11:16:17 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:16:17 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:16:17 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:16:21 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cuda
+2025-11-11 11:16:21 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:16:21 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:16:22 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:16:22 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:16:22 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:16:22 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:16:27 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cuda
+2025-11-11 11:16:27 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:16:27 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:16:27 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:16:27 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:16:27 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:16:29 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:16:43 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: Weights only load failed. This file can still be loaded, to do so you have two options, [1mdo those steps only if you trust the source of the checkpoint[0m. 
+	(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+	(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.
+	WeightsUnpickler error: Unsupported global: GLOBAL TTS.tts.models.xtts.XttsArgs was not an allowed global by default. Please use `torch.serialization.add_safe_globals([TTS.tts.models.xtts.XttsArgs])` or the `torch.serialization.safe_globals([TTS.tts.models.xtts.XttsArgs])` context manager to allowlist this global if you trust this class/function.
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+2025-11-11 11:19:35 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:19:35 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:19:35 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:19:39 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cuda
+2025-11-11 11:19:39 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:19:39 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:19:40 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:19:40 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:19:40 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:19:40 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:19:45 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cuda
+2025-11-11 11:19:45 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:19:45 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:19:45 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:19:45 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:19:45 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:19:47 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:20:03 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: Torch not compiled with CUDA enabled
+2025-11-11 11:21:14 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:21:14 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:21:14 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:21:18 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cuda
+2025-11-11 11:21:18 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:21:18 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:21:19 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:21:19 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:21:19 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:21:19 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:21:24 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cuda
+2025-11-11 11:21:24 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:21:24 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:21:24 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:21:24 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:21:24 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:21:26 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:21:41 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: Torch not compiled with CUDA enabled
+2025-11-11 11:22:40 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:22:40 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:22:40 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:22:43 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: Requested float16 compute type, but the target device or backend do not support efficient float16 computation.
+2025-11-11 11:24:41 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:24:41 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:24:41 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:24:47 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 11:24:47 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:24:47 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:24:48 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:24:48 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:24:48 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:24:48 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:24:53 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 11:24:53 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:24:53 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:24:53 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:24:53 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:24:53 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:24:55 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:25:10 | WARNING  | apps.tts.xtts_service:__init__ - Референсный голос не найден: ./data/voices/default.wav
+2025-11-11 11:25:10 | INFO     | apps.tts.xtts_service:__init__ - Будет использован стандартный голос модели
+2025-11-11 11:25:10 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 11:25:10 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 11:25:10 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 11:25:11 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 11:25:11 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 11:33:04 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: a4706dc9-d93c-427f-9c03-1787b6ee600d
+2025-11-11 11:33:04 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: [Errno 2] No such file or directory: '/tmp/audio_89a23373-0660-444f-b11f-6ab261ee47aa.wav'
+2025-11-11 11:33:13 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 825cbd6b-7267-41ea-9b11-64d0c519fc9f
+2025-11-11 11:33:13 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: [Errno 2] No such file or directory: '/tmp/audio_e0ff06b8-2c50-4a29-97bf-6df477e76c0f.wav'
+2025-11-11 11:34:11 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 11:34:11 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 11:34:11 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 11:34:25 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:34:25 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:34:25 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:34:31 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 11:34:31 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:34:31 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:34:32 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:34:32 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:34:32 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:34:32 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:34:38 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 11:34:38 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:34:38 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:34:38 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:34:38 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:34:38 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:34:39 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:34:54 | WARNING  | apps.tts.xtts_service:__init__ - Референсный голос не найден: ./data/voices/default.wav
+2025-11-11 11:34:54 | INFO     | apps.tts.xtts_service:__init__ - Будет использован стандартный голос модели
+2025-11-11 11:34:54 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 11:34:54 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 11:34:54 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 11:34:54 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 11:34:54 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 11:35:10 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 2ad9bf6a-d6e8-4db2-a392-d45d8227fe4a
+2025-11-11 11:35:10 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: [Errno 2] No such file or directory: '/tmp/audio_a15809cf-dedd-44f8-affa-f76efb6147a7.wav'
+2025-11-11 11:35:25 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: b1671c87-2e35-4dab-9d28-0779c923d85c
+2025-11-11 11:35:25 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: [Errno 2] No such file or directory: '/tmp/audio_2ecd6093-e1aa-4ac6-8676-7cf9dd7e7ef9.wav'
+2025-11-11 11:37:54 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 11:37:54 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 11:37:54 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 11:38:08 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:38:08 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:38:08 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:38:14 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 11:38:14 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:38:14 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:38:15 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:38:15 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:38:15 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:38:15 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:38:21 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 11:38:21 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:38:21 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:38:21 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:38:21 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:38:21 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:38:23 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:38:38 | WARNING  | apps.tts.xtts_service:__init__ - Референсный голос не найден: ./data/voices/default.wav
+2025-11-11 11:38:38 | INFO     | apps.tts.xtts_service:__init__ - Будет использован стандартный голос модели
+2025-11-11 11:38:38 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 11:38:38 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 11:38:38 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 11:38:38 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 11:38:38 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 11:40:11 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: e9095ffe-b3f6-4cc7-b16d-cc1587370fb2
+2025-11-11 11:40:11 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: 'asr'
+2025-11-11 11:43:36 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 11:43:36 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 11:43:36 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 11:43:49 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:43:49 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:43:49 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:43:55 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 11:43:55 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:43:55 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:43:56 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:43:56 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:43:56 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:43:56 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:44:02 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 11:44:02 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:44:02 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:44:02 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:44:02 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:44:02 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:44:04 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:44:19 | WARNING  | apps.tts.xtts_service:__init__ - Референсный голос не найден: ./data/voices/default.wav
+2025-11-11 11:44:19 | INFO     | apps.tts.xtts_service:__init__ - Будет использован стандартный голос модели
+2025-11-11 11:44:19 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 11:44:19 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 11:44:19 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 11:44:19 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 11:44:19 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 11:45:24 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: b7a67883-0a4e-4711-ac2e-0c1068a985a4
+2025-11-11 11:45:24 | ERROR    | apps.asr.whisper_service:transcribe - Ошибка транскрипции: Error opening 'C:\\Users\\admin\\AppData\\Local\\Temp\\audio_460318d7-d5fe-4e56-9119-f4ec541e6149.wav': Format not recognised.
+2025-11-11 11:45:24 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: Error opening 'C:\\Users\\admin\\AppData\\Local\\Temp\\audio_460318d7-d5fe-4e56-9119-f4ec541e6149.wav': Format not recognised.
+2025-11-11 11:47:01 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 805839b7-2d0d-49c2-9741-7031c6028b78
+2025-11-11 11:47:17 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет....' [conf=0.74, 16087ms]
+2025-11-11 11:47:17 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет.
+2025-11-11 11:47:18 | ERROR    | apps.rag.retriever:retrieve - Ошибка поиска: list index out of range
+2025-11-11 11:47:30 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 12266ms]
+2025-11-11 11:47:30 | ERROR    | apps.tts.xtts_service:synthesize - Ошибка синтеза речи: Model is multi-speaker but no `speaker` is provided.
+2025-11-11 11:47:30 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: Model is multi-speaker but no `speaker` is provided.
+2025-11-11 11:49:45 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 11:49:45 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 11:49:45 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 11:50:01 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:50:01 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:50:01 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:50:07 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 11:50:07 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:50:07 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:50:08 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:50:08 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:50:08 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:50:08 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:50:13 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 11:50:13 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:50:13 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:50:13 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:50:13 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:50:13 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:50:15 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:50:31 | WARNING  | apps.tts.xtts_service:__init__ - Референсный голос не найден: ./data/voices/default.wav
+2025-11-11 11:50:31 | INFO     | apps.tts.xtts_service:__init__ - Будет использован стандартный голос модели
+2025-11-11 11:50:31 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 11:50:31 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 11:50:31 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 11:50:31 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 11:50:31 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 11:50:42 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 213cf002-4cba-4a50-a36e-a249049e8680
+2025-11-11 11:50:55 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.67, 13563ms]
+2025-11-11 11:50:55 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 11:50:56 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 11:51:08 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 12471ms]
+2025-11-11 11:51:08 | ERROR    | apps.tts.xtts_service:synthesize - Ошибка синтеза речи: Model is multi-speaker but no `speaker` is provided.
+2025-11-11 11:51:08 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: Model is multi-speaker but no `speaker` is provided.
+2025-11-11 11:55:36 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 11:55:36 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 11:55:36 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 11:55:53 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:55:53 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:55:53 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:56:00 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 11:56:00 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:56:00 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:56:01 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:56:01 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:56:01 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:56:01 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:56:07 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 11:56:07 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:56:07 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:56:07 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:56:07 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:56:07 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:56:09 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:56:24 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 11:56:24 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 11:56:24 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 11:56:25 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 11:56:25 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 11:57:44 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: a540e1b9-43ec-49bd-9b2c-666c4bbe8135
+2025-11-11 11:57:57 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет....' [conf=0.63, 13473ms]
+2025-11-11 11:57:57 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет.
+2025-11-11 11:57:58 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет....'
+2025-11-11 11:58:10 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 12302ms]
+2025-11-11 11:58:10 | ERROR    | apps.tts.xtts_service:synthesize - Ошибка синтеза речи: TorchCodec is required for load_with_torchcodec. Please install torchcodec to use this function.
+2025-11-11 11:58:10 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: TorchCodec is required for load_with_torchcodec. Please install torchcodec to use this function.
+2025-11-11 11:58:42 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 11:58:42 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 11:58:42 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 11:59:04 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 11:59:04 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 11:59:04 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 11:59:11 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 11:59:11 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 11:59:11 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 11:59:12 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 11:59:12 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 11:59:12 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 11:59:12 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 11:59:18 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 11:59:18 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 11:59:18 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 11:59:18 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 11:59:18 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 11:59:18 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 11:59:20 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 11:59:36 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 11:59:36 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 11:59:36 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 11:59:36 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 11:59:36 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 11:59:51 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 3ab8b941-a382-4c6a-8229-0a931f547bc6
+2025-11-11 12:00:05 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.65, 14740ms]
+2025-11-11 12:00:05 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 12:00:06 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 12:00:18 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 12494ms]
+2025-11-11 12:00:18 | ERROR    | apps.tts.xtts_service:synthesize - Ошибка синтеза речи: Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, and 7 on all platforms, and 8 on Mac and Linux.
+          2. The PyTorch version (2.9.0+cpu) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core8.dll
+FFmpeg version 7: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core7.dll
+FFmpeg version 6: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core6.dll
+FFmpeg version 5: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core5.dll
+FFmpeg version 4: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll
+[end of libtorchcodec loading traceback].
+2025-11-11 12:00:18 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, and 7 on all platforms, and 8 on Mac and Linux.
+          2. The PyTorch version (2.9.0+cpu) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core8.dll
+FFmpeg version 7: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core7.dll
+FFmpeg version 6: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core6.dll
+FFmpeg version 5: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core5.dll
+FFmpeg version 4: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll
+[end of libtorchcodec loading traceback].
+2025-11-11 12:01:31 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 12:01:31 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 12:01:31 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 12:06:55 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 12:06:55 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 12:06:55 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 12:07:02 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 12:07:02 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 12:07:02 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 12:07:03 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 12:07:03 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 12:07:03 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 12:07:03 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 12:07:09 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 12:07:09 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 12:07:09 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 12:07:09 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 12:07:09 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 12:07:09 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 12:07:11 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 12:07:28 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 12:07:28 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 12:07:28 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 12:07:28 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 12:07:28 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 12:08:04 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: cef23365-4853-4948-bbc0-6a52d9521a07
+2025-11-11 12:08:19 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.65, 14906ms]
+2025-11-11 12:08:19 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 12:08:19 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 12:08:32 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 12949ms]
+2025-11-11 12:08:32 | ERROR    | apps.tts.xtts_service:synthesize - Ошибка синтеза речи: Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, and 7 on all platforms, and 8 on Mac and Linux.
+          2. The PyTorch version (2.9.0+cpu) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core8.dll
+FFmpeg version 7: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core7.dll
+FFmpeg version 6: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core6.dll
+FFmpeg version 5: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core5.dll
+FFmpeg version 4: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll
+[end of libtorchcodec loading traceback].
+2025-11-11 12:08:32 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, and 7 on all platforms, and 8 on Mac and Linux.
+          2. The PyTorch version (2.9.0+cpu) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core8.dll
+FFmpeg version 7: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core7.dll
+FFmpeg version 6: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core6.dll
+FFmpeg version 5: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core5.dll
+FFmpeg version 4: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll
+[end of libtorchcodec loading traceback].
+2025-11-11 12:10:03 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 12:10:03 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 12:10:03 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 12:10:18 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 12:10:19 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 12:10:19 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 12:10:25 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 12:10:25 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 12:10:25 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 12:10:26 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 12:10:26 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 12:10:26 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 12:10:26 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 12:10:32 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 12:10:32 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 12:10:32 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 12:10:32 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 12:10:32 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 12:10:32 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 12:10:34 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 12:10:50 | INFO     | apps.tts.xtts_service:__init__ - ⚠️ Клонирование голоса отключено (Windows ограничение)
+2025-11-11 12:10:50 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 12:10:50 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 12:10:50 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 12:10:50 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 12:10:50 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 12:11:22 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 3d9642ad-d973-482e-8b2f-e90d8d7c6989
+2025-11-11 12:11:36 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.73, 13571ms]
+2025-11-11 12:11:36 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 12:11:36 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 12:11:48 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 12253ms]
+2025-11-11 12:11:48 | ERROR    | apps.tts.xtts_service:synthesize - Ошибка синтеза речи: Model is multi-speaker but no `speaker` is provided.
+2025-11-11 12:11:48 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: Model is multi-speaker but no `speaker` is provided.
+2025-11-11 12:13:36 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 12:13:36 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 12:13:36 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 12:14:01 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 12:14:01 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 12:14:01 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 12:14:08 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 12:14:08 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 12:14:08 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 12:14:09 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 12:14:09 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 12:14:09 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 12:14:09 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 12:14:14 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 12:14:14 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 12:14:14 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 12:14:14 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 12:14:14 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 12:14:14 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 12:14:16 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 12:14:33 | INFO     | apps.tts.xtts_service:__init__ - ⚠️ Клонирование голоса отключено (Windows ограничение)
+2025-11-11 12:14:33 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 12:14:33 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 12:14:33 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 12:14:33 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 12:14:33 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 12:14:46 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: ceb2a18c-2485-40bb-845e-a34ef77fbfbf
+2025-11-11 12:15:00 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.67, 13601ms]
+2025-11-11 12:15:00 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 12:15:00 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 12:15:12 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 12296ms]
+2025-11-11 12:15:12 | INFO     | apps.tts.xtts_service:synthesize - Используется встроенный голос модели
+2025-11-11 12:15:12 | ERROR    | apps.tts.xtts_service:synthesize - Ошибка синтеза речи: Model is multi-speaker but no `speaker` is provided.
+2025-11-11 12:15:12 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: Model is multi-speaker but no `speaker` is provided.
+2025-11-11 12:17:54 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 12:17:54 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 12:17:54 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 12:18:09 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 12:18:09 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 12:18:09 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 12:18:16 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 12:18:16 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 12:18:16 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 12:18:17 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 12:18:17 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 12:18:17 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 12:18:17 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 12:18:22 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 12:18:22 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 12:18:23 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 12:18:23 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 12:18:23 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 12:18:23 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 12:18:25 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 12:18:40 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 12:18:40 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 12:18:40 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 12:18:40 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 12:18:40 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 12:18:40 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 12:19:17 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: bff7e05f-d8a7-481c-9382-34946351dcd8
+2025-11-11 12:19:31 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.70, 13533ms]
+2025-11-11 12:19:31 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 12:19:31 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 12:19:43 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 12448ms]
+2025-11-11 12:19:43 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 12:19:43 | WARNING  | apps.tts.xtts_service:synthesize - Не удалось проверить/конвертировать speaker_wav: Error opening './data/voices/default.wav': Format not recognised.
+2025-11-11 12:19:43 | ERROR    | apps.tts.xtts_service:synthesize - Ошибка синтеза речи: Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, and 7 on all platforms, and 8 on Mac and Linux.
+          2. The PyTorch version (2.9.0+cpu) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core8.dll
+FFmpeg version 7: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core7.dll
+FFmpeg version 6: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core6.dll
+FFmpeg version 5: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core5.dll
+FFmpeg version 4: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll
+[end of libtorchcodec loading traceback].
+2025-11-11 12:19:43 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, and 7 on all platforms, and 8 on Mac and Linux.
+          2. The PyTorch version (2.9.0+cpu) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core8.dll
+FFmpeg version 7: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core7.dll
+FFmpeg version 6: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core6.dll
+FFmpeg version 5: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core5.dll
+FFmpeg version 4: Could not load this library: C:\Users\admin\Desktop\Projects\voice-assistant\venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll
+[end of libtorchcodec loading traceback].
+2025-11-11 12:22:38 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 12:22:38 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 12:22:38 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 12:26:03 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 12:26:04 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 12:26:04 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 12:26:12 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 12:26:12 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 12:26:12 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 12:26:12 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 12:26:12 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 12:26:12 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 12:26:13 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 12:26:19 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 12:26:19 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 12:26:20 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 12:26:20 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 12:26:20 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 12:26:20 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 12:26:22 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 12:26:39 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 12:26:39 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 12:26:39 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 12:26:39 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 12:26:39 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 12:26:39 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 12:27:20 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: da5d069f-a875-41c2-9929-556bb487984d
+2025-11-11 12:27:37 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.64, 16206ms]
+2025-11-11 12:27:37 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 12:27:37 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 12:27:50 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 12786ms]
+2025-11-11 12:27:50 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 12:27:50 | WARNING  | apps.tts.xtts_service:synthesize - Не удалось проверить/конвертировать speaker_wav: Error opening './data/voices/default.wav': Format not recognised.
+2025-11-11 12:27:50 | ERROR    | apps.tts.xtts_service:synthesize - Ошибка синтеза речи: Error opening './data/voices/default.wav': Format not recognised.
+2025-11-11 12:27:50 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: Error opening './data/voices/default.wav': Format not recognised.
+2025-11-11 12:28:52 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 12:28:52 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 12:28:52 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 12:30:53 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 12:30:53 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 12:30:53 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 12:31:01 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 12:31:01 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 12:31:01 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 12:31:02 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 12:31:02 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 12:31:02 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 12:31:02 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 12:31:08 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 12:31:08 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 12:31:08 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 12:31:08 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 12:31:08 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 12:31:08 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 12:31:10 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 12:31:27 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 12:31:27 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 12:31:27 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 12:31:27 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 12:31:27 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 12:31:27 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 12:31:41 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 4031f865-0d31-4d8d-99b0-f618a71bd2b4
+2025-11-11 12:31:55 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.63, 14319ms]
+2025-11-11 12:31:55 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 12:31:55 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 12:32:08 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 12704ms]
+2025-11-11 12:32:08 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 12:32:20 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Привет! Как я могу помочь вам ...' → 5.3s аудио [12704ms]
+2025-11-11 12:32:20 | ERROR    | apps.feedback.storage:save_dialog - Ошибка сохранения диалога: ОШИБКА:  отношение "sessions" не существует
+LINE 2:                 SELECT id, user_id FROM sessions
+                                                ^
+
+2025-11-11 12:32:20 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: ОШИБКА:  отношение "sessions" не существует
+LINE 2:                 SELECT id, user_id FROM sessions
+                                                ^
+
+2025-11-11 12:33:11 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 12:33:11 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 12:33:11 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 12:39:44 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 12:39:44 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 12:39:44 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 12:39:51 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 12:39:51 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 12:39:51 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 12:39:52 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 12:39:52 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 12:39:52 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 12:39:52 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 12:39:58 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 12:39:58 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 12:39:58 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 12:39:58 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 12:39:58 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 12:39:58 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 12:40:00 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 12:40:17 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 12:40:17 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 12:40:17 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 12:40:17 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 12:40:17 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 12:40:17 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 12:40:49 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 1fd7d91d-750e-4c2d-b02f-7a1495bbebe1
+2025-11-11 12:41:04 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.63, 15009ms]
+2025-11-11 12:41:04 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 12:41:05 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 12:41:18 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 13306ms]
+2025-11-11 12:41:18 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 12:41:29 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Привет! Как я могу помочь вам ...' → 4.6s аудио [10841ms]
+2025-11-11 12:41:29 | ERROR    | apps.feedback.storage:save_dialog - Ошибка сохранения диалога: ОШИБКА:  столбец "session_key" не существует
+LINE 3:                 WHERE session_key = '1fd7d91d-750e-4c2d-b02f...
+                              ^
+HINT:  Возможно, предполагалась ссылка на столбец "sessions.session_id".
+
+2025-11-11 12:41:29 | ERROR    | apps.api.routes:audio_query - Ошибка в audio_query: ОШИБКА:  столбец "session_key" не существует
+LINE 3:                 WHERE session_key = '1fd7d91d-750e-4c2d-b02f...
+                              ^
+HINT:  Возможно, предполагалась ссылка на столбец "sessions.session_id".
+
+2025-11-11 12:44:40 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 12:44:40 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 12:44:40 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 12:44:55 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 12:44:55 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 12:44:55 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 12:45:03 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 12:45:03 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 12:45:03 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 12:45:04 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 12:45:04 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 12:45:04 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 12:45:04 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 12:45:10 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 12:45:10 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 12:45:10 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 12:45:10 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 12:45:10 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 12:45:10 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 12:45:12 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 12:45:29 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 12:45:29 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 12:45:29 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 12:45:29 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 12:45:29 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 12:45:29 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 12:45:45 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 09bc9b4f-8d68-41e6-b7c2-b0b9b5e731ce
+2025-11-11 12:46:00 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.58, 14658ms]
+2025-11-11 12:46:00 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 12:46:00 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 12:46:13 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 13159ms]
+2025-11-11 12:46:13 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 12:46:23 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Привет! Как я могу помочь вам ...' → 4.2s аудио [10052ms]
+2025-11-11 12:49:49 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 12:49:49 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 12:49:49 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 12:50:05 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 12:50:05 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 12:50:05 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: large-v3
+2025-11-11 12:50:12 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper large-v3 загружена на cpu
+2025-11-11 12:50:12 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 12:50:12 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 12:50:13 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 12:50:13 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 12:50:13 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 12:50:13 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 12:50:19 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 12:50:19 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 12:50:19 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 12:50:19 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 12:50:19 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 12:50:19 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 12:50:21 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 12:50:37 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 12:50:37 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 12:50:37 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 12:50:37 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 12:50:37 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 12:50:37 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 12:51:32 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 1935cecb-38bf-4433-a063-d81b4d0cded5
+2025-11-11 12:51:47 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет-привет!...' [conf=0.63, 14760ms]
+2025-11-11 12:51:47 | INFO     | apps.api.routes:audio_query - Распознано: Привет-привет!
+2025-11-11 12:51:47 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет-привет!...'
+2025-11-11 12:52:00 | INFO     | apps.llm.service:generate - LLM: 'Привет! Как я могу помочь вам сегодня?...' [131→13 tokens, 13192ms]
+2025-11-11 12:52:00 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 12:52:13 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Привет! Как я могу помочь вам ...' → 5.7s аудио [13199ms]
+2025-11-11 12:52:33 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 15ef8e0f-2435-4f08-be7f-6bb60de64ee7
+2025-11-11 12:52:48 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Расскажу, какая погода....' [conf=0.87, 14959ms]
+2025-11-11 12:52:48 | INFO     | apps.api.routes:audio_query - Распознано: Расскажу, какая погода.
+2025-11-11 12:52:48 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Расскажу, какая погода....'
+2025-11-11 12:52:56 | INFO     | apps.llm.service:generate - LLM: 'Конечно, расскажите погоду, и я помогу вам интерпр...' [134→33 tokens, 7776ms]
+2025-11-11 12:52:56 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 12:53:18 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Конечно, расскажите погоду, и ...' → 7.7s аудио [22043ms]
+2025-11-11 12:57:53 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 12:57:53 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 12:57:53 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 12:58:09 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 12:58:09 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 12:58:09 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 12:58:32 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 12:58:32 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 12:58:32 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 12:58:32 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 12:58:32 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 12:58:32 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 12:58:32 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 12:58:38 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 12:58:38 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 12:58:38 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 12:58:38 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 12:58:38 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 12:58:38 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 12:58:40 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 12:58:56 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 12:58:56 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 12:58:56 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 12:58:56 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 12:58:56 | ERROR    | apps.feedback.storage:__init__ - Ошибка подключения к БД: 
+2025-11-11 12:58:56 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: 
+2025-11-11 13:00:48 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 13:00:48 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 13:00:48 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 13:00:49 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 13:00:49 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 13:00:49 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 13:00:50 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 13:00:50 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 13:00:50 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 13:00:50 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 13:00:56 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 13:00:56 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 13:00:56 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 13:00:56 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 13:00:56 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 13:00:56 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 13:00:58 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 13:01:15 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 13:01:15 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 13:01:15 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 13:01:15 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 13:01:15 | ERROR    | apps.feedback.storage:__init__ - Ошибка подключения к БД: 
+2025-11-11 13:01:15 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: 
+2025-11-11 13:02:11 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 13:02:11 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 13:02:11 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 13:02:12 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 13:02:12 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 13:02:12 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 13:02:13 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 13:02:13 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 13:02:13 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 13:02:13 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 13:02:18 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 13:02:18 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 13:02:18 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 13:02:18 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 13:02:18 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 13:02:18 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 13:02:20 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 13:02:35 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 13:02:35 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 13:02:35 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 13:02:35 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 13:02:36 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 13:02:36 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 13:03:10 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: b26be6a0-344f-4fee-b2c6-1052bd5a7a2c
+2025-11-11 13:03:12 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет, как у тебя дела?...' [conf=0.36, 1119ms]
+2025-11-11 13:03:12 | INFO     | apps.api.routes:audio_query - Распознано: Привет, как у тебя дела?
+2025-11-11 13:03:12 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Привет, как у тебя дела?...'
+2025-11-11 13:03:22 | INFO     | apps.llm.service:generate - LLM: 'Здравствуйте! У меня все хорошо, спасибо. Как могу...' [89→25 tokens, 10619ms]
+2025-11-11 13:03:22 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:03:41 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Здравствуйте! У меня все хорош...' → 6.5s аудио [18790ms]
+2025-11-11 13:05:00 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 89a3e832-5339-4b97-8ae9-9eab9b19af46
+2025-11-11 13:05:01 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Меня Никита зовут тебя....' [conf=0.14, 1064ms]
+2025-11-11 13:05:01 | INFO     | apps.api.routes:audio_query - Распознано: Меня Никита зовут тебя.
+2025-11-11 13:05:01 | WARNING  | apps.rag.retriever:retrieve - Нет результатов для запроса: 'Меня Никита зовут тебя....'
+2025-11-11 13:05:06 | INFO     | apps.llm.service:generate - LLM: 'Привет, Никита! Как я могу помочь тебе сегодня?...' [91→17 tokens, 4937ms]
+2025-11-11 13:05:06 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:05:20 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Привет, Никита! Как я могу пом...' → 4.3s аудио [13505ms]
+2025-11-11 13:12:20 | INFO     | apps.feedback.storage:save_document - Документ 1 сохранён: информация обо мне 
+2025-11-11 13:12:20 | INFO     | apps.rag.retriever:index_document - Индексация документа: data/raw/03d22f4d-2888-4f2c-8fdc-cac17e3b8b31_about_me.txt
+2025-11-11 13:12:20 | INFO     | apps.rag.retriever:index_document - Создано 2 чанков
+2025-11-11 13:12:22 | INFO     | apps.rag.embedder:embed_batch - Создано 2 эмбеддингов [1507ms, ~753.5ms/текст]
+2025-11-11 13:12:22 | SUCCESS  | apps.rag.retriever:index_document - ✓ Документ проиндексирован: 2 чанков
+2025-11-11 13:12:22 | SUCCESS  | apps.api.routes:upload_document - Документ about_me.txt проиндексирован
+2025-11-11 13:13:04 | INFO     | apps.feedback.storage:save_document - Документ 2 сохранён: информация обо мне 
+2025-11-11 13:13:04 | INFO     | apps.rag.retriever:index_document - Индексация документа: data/raw/fbca5bb7-b907-4253-bd4c-1235f6be993a_about_me.txt
+2025-11-11 13:13:04 | INFO     | apps.rag.retriever:index_document - Создано 2 чанков
+2025-11-11 13:13:06 | INFO     | apps.rag.embedder:embed_batch - Создано 2 эмбеддингов [1519ms, ~759.5ms/текст]
+2025-11-11 13:13:06 | SUCCESS  | apps.rag.retriever:index_document - ✓ Документ проиндексирован: 2 чанков
+2025-11-11 13:13:06 | SUCCESS  | apps.api.routes:upload_document - Документ about_me.txt проиндексирован
+2025-11-11 13:13:30 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 7bcaa1f6-f982-469d-8dfa-1484ba56fd6c
+2025-11-11 13:13:31 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Расскажешь, что ты знаешь обо мне?...' [conf=0.58, 1063ms]
+2025-11-11 13:13:31 | INFO     | apps.api.routes:audio_query - Распознано: Расскажешь, что ты знаешь обо мне?
+2025-11-11 13:13:31 | ERROR    | apps.rag.retriever:retrieve - Ошибка поиска: Invalid format specifier
+2025-11-11 13:13:39 | INFO     | apps.llm.service:generate - LLM: 'Извините, но у меня нет информации о вас, так как ...' [92→32 tokens, 7677ms]
+2025-11-11 13:13:39 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:13:58 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Извините, но у меня нет информ...' → 6.8s аудио [18524ms]
+2025-11-11 13:14:18 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 81f97e8e-9929-49d8-8979-5c7ab6570b90
+2025-11-11 13:14:19 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Как меня зовут, ты знаешь?...' [conf=0.41, 1070ms]
+2025-11-11 13:14:19 | INFO     | apps.api.routes:audio_query - Распознано: Как меня зовут, ты знаешь?
+2025-11-11 13:14:19 | ERROR    | apps.rag.retriever:retrieve - Ошибка поиска: Invalid format specifier
+2025-11-11 13:14:25 | INFO     | apps.llm.service:generate - LLM: 'Конечно, тебя зовут [твое имя], если ты поделился ...' [90→23 tokens, 5638ms]
+2025-11-11 13:14:25 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:14:37 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Конечно, тебя зовут [твое имя]...' → 4.4s аудио [12209ms]
+2025-11-11 13:17:09 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 9c7678c2-9618-4b1b-bd86-aeab3dac3342
+2025-11-11 13:17:11 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Ты не сказал мою имя, ты сказал меня твою имя, но ...' [conf=0.68, 1172ms]
+2025-11-11 13:17:11 | INFO     | apps.api.routes:audio_query - Распознано: Ты не сказал мою имя, ты сказал меня твою имя, но это не мою имя.  Как меня правильно зовут? Ты знаешь, чем я увлекаюсь?
+2025-11-11 13:17:11 | ERROR    | apps.rag.retriever:retrieve - Ошибка поиска: Invalid format specifier
+2025-11-11 13:17:28 | INFO     | apps.llm.service:generate - LLM: 'Извините за путаницу. Ваше имя — это Мария (или др...' [123→71 tokens, 17479ms]
+2025-11-11 13:17:28 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:18:10 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Извините за путаницу. Ваше имя...' → 15.1s аудио [42039ms]
+2025-11-11 13:18:35 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: c507cde9-ce52-4723-b170-9570fae69d70
+2025-11-11 13:18:36 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'УTBS какая-то информация обомни....' [conf=0.10, 1013ms]
+2025-11-11 13:18:36 | INFO     | apps.api.routes:audio_query - Распознано: УTBS какая-то информация обомни.
+2025-11-11 13:18:36 | ERROR    | apps.rag.retriever:retrieve - Ошибка поиска: Invalid format specifier
+2025-11-11 13:18:46 | INFO     | apps.llm.service:generate - LLM: 'Извините, не могли бы вы уточнить, о какой информа...' [92→40 tokens, 9133ms]
+2025-11-11 13:18:46 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:19:11 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Извините, не могли бы вы уточн...' → 9.1s аудио [25543ms]
+2025-11-11 13:19:28 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 4e4117e8-0d5e-43a8-a88e-59db9892129e
+2025-11-11 13:19:29 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Ну хорошо, например, знаешь ли ты мою почту?...' [conf=0.54, 1021ms]
+2025-11-11 13:19:29 | INFO     | apps.api.routes:audio_query - Распознано: Ну хорошо, например, знаешь ли ты мою почту?
+2025-11-11 13:19:29 | ERROR    | apps.rag.retriever:retrieve - Ошибка поиска: Invalid format specifier
+2025-11-11 13:19:37 | INFO     | apps.llm.service:generate - LLM: 'К сожалению, я не имею доступа к вашей личной инфо...' [97→30 tokens, 7529ms]
+2025-11-11 13:19:37 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:19:54 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'К сожалению, я не имею доступа...' → 6.2s аудио [17125ms]
+2025-11-11 13:21:59 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 13:21:59 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 13:21:59 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 13:22:13 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 13:22:13 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 13:22:13 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 13:22:14 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 13:22:14 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 13:22:14 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 13:22:15 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 13:22:15 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 13:22:15 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 13:22:15 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 13:22:20 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 13:22:20 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 13:22:20 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 13:22:20 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 13:22:20 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 13:22:20 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 13:22:22 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 13:22:38 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 13:22:38 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 13:22:38 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 13:22:38 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 13:22:38 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 13:22:38 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 13:23:35 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 9b9a8088-dcae-4425-8ff0-a0701f6443e6
+2025-11-11 13:23:36 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет! Ты знаешь, как меня зовут?...' [conf=0.54, 1059ms]
+2025-11-11 13:23:36 | INFO     | apps.api.routes:audio_query - Распознано: Привет! Ты знаешь, как меня зовут?
+2025-11-11 13:23:36 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.464, 168ms]
+2025-11-11 13:25:47 | INFO     | apps.llm.service:generate - LLM: 'Здравствуйте! Меня зовут XTTS, я голосовой ассисте...' [1503→46 tokens, 131143ms]
+2025-11-11 13:25:47 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:26:12 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Здравствуйте! Меня зовут XTTS,...' → 10.3s аудио [24782ms]
+2025-11-11 13:28:45 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 13:28:45 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 13:28:45 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 13:29:03 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 13:29:03 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 13:29:03 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 13:29:04 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 13:29:04 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 13:29:04 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 13:29:05 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 13:29:05 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 13:29:05 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 13:29:05 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 13:29:11 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 13:29:11 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 13:29:11 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 13:29:11 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 13:29:11 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 13:29:11 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 13:29:14 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 13:29:34 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 13:29:34 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 13:29:34 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 13:29:34 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 13:29:34 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 13:29:34 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 13:29:52 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 89bee90e-644f-48d0-a4cb-c12f37b1d562
+2025-11-11 13:29:53 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет! Ты знаешь как он назвал?...' [conf=0.15, 1136ms]
+2025-11-11 13:29:53 | INFO     | apps.api.routes:audio_query - Распознано: Привет! Ты знаешь как он назвал?
+2025-11-11 13:29:53 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.414, 163ms]
+2025-11-11 13:32:08 | INFO     | apps.llm.service:generate - LLM: 'Привет! Проект называется голосовым ассистентом на...' [1555→25 tokens, 134645ms]
+2025-11-11 13:32:08 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:32:26 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Привет! Проект называется голо...' → 7.9s аудио [17583ms]
+2025-11-11 13:32:40 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: aad89898-69e5-4adf-919c-33a68f95a6b7
+2025-11-11 13:32:41 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Как меня зовут?...' [conf=0.41, 976ms]
+2025-11-11 13:32:41 | INFO     | apps.api.routes:audio_query - Распознано: Как меня зовут?
+2025-11-11 13:32:41 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.430, 178ms]
+2025-11-11 13:32:47 | INFO     | apps.llm.service:generate - LLM: 'Вас зовут Никита. Вы живете в Батуми, Грузия....' [1547→22 tokens, 5679ms]
+2025-11-11 13:32:47 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:33:00 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Вас зовут Никита. Вы живете в ...' → 5.4s аудио [12991ms]
+2025-11-11 13:33:13 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: d6a3b5db-b74f-4766-9536-0183c0a11b34
+2025-11-11 13:33:14 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Чем я занимаюсь?...' [conf=0.15, 1036ms]
+2025-11-11 13:33:14 | INFO     | apps.api.routes:audio_query - Распознано: Чем я занимаюсь?
+2025-11-11 13:33:14 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.419, 156ms]
+2025-11-11 13:33:25 | INFO     | apps.llm.service:generate - LLM: 'Вы работаете над проектом голосового ассистента на...' [1547→46 tokens, 10618ms]
+2025-11-11 13:33:25 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:33:54 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Вы работаете над проектом голо...' → 10.8s аудио [29327ms]
+2025-11-11 13:34:19 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: cbad46a7-1b2f-4a88-9f4e-3d54ae15f7c2
+2025-11-11 13:34:20 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Если я тебе буду звать сали, ты запомнишь это?...' [conf=0.57, 1035ms]
+2025-11-11 13:34:20 | INFO     | apps.api.routes:audio_query - Распознано: Если я тебе буду звать сали, ты запомнишь это?
+2025-11-11 13:34:20 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.415, 181ms]
+2025-11-11 13:36:31 | INFO     | apps.llm.service:generate - LLM: 'Да, я запомню. С этого момента ты для меня будешь ...' [1559→20 tokens, 130867ms]
+2025-11-11 13:36:31 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:36:45 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Да, я запомню. С этого момента...' → 5.5s аудио [13701ms]
+2025-11-11 13:37:26 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 86fabb59-9972-44c6-92e1-c52eb3def89b
+2025-11-11 13:37:27 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Как меня зовут?...' [conf=0.42, 982ms]
+2025-11-11 13:37:27 | INFO     | apps.api.routes:audio_query - Распознано: Как меня зовут?
+2025-11-11 13:37:27 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.430, 173ms]
+2025-11-11 13:39:25 | INFO     | apps.llm.service:generate - LLM: 'Вас зовут Никита....' [1547→9 tokens, 118289ms]
+2025-11-11 13:39:25 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:39:31 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Вас зовут Никита....' → 2.4s аудио [5434ms]
+2025-11-11 13:40:01 | INFO     | apps.api.routes:get_or_create_session - Создана новая сессия: 796ed75d-555c-417a-b21e-b4b7aa36fcea
+2025-11-11 13:40:02 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Ты знаешь мою почту или расскажи, чем я занимаюсь?...' [conf=0.65, 1063ms]
+2025-11-11 13:40:02 | INFO     | apps.api.routes:audio_query - Распознано: Ты знаешь мою почту или расскажи, чем я занимаюсь?
+2025-11-11 13:40:02 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.441, 181ms]
+2025-11-11 13:40:24 | INFO     | apps.llm.service:generate - LLM: 'Тебя зовут Никита, ты живешь в Батуми, Грузия. Ты ...' [1559→96 tokens, 21872ms]
+2025-11-11 13:40:24 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 13:41:26 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Тебя зовут Никита, ты живешь в...' → 22.6s аудио [61376ms]
+2025-11-11 14:26:59 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 14:26:59 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 14:26:59 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 14:27:35 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 14:27:36 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 14:27:36 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 14:27:36 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 14:27:36 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 14:27:36 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 14:27:37 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 14:27:37 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 14:27:37 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 14:27:37 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 14:27:44 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 14:27:44 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 14:27:44 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 14:27:44 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 14:27:44 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 14:27:44 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 14:27:48 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 14:28:08 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 14:28:08 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 14:28:08 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 14:28:08 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 14:28:08 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 14:28:08 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 14:30:31 | INFO     | apps.api.routes:stream_generator - 🎙️ Шаг 1: ASR...
+2025-11-11 14:30:32 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет! Расскажи, как меня зовут и чем я занимаюсь...' [conf=0.61, 1155ms]
+2025-11-11 14:30:32 | INFO     | apps.api.routes:stream_generator - ✅ Распознано: Привет! Расскажи, как меня зовут и чем я занимаюсь?
+2025-11-11 14:30:32 | INFO     | apps.api.routes:stream_generator - 📚 Шаг 2: RAG...
+2025-11-11 14:30:33 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.482, 216ms]
+2025-11-11 14:30:33 | INFO     | apps.api.routes:stream_generator - ✅ Найдено 4 чанков
+2025-11-11 14:30:33 | INFO     | apps.api.routes:stream_generator - 🚀 Шаг 3: Стриминг LLM → TTS...
+2025-11-11 14:30:33 | INFO     | apps.tts.xtts_service:synthesize_stream - 🎤 Начало стримингового TTS...
+2025-11-11 14:30:33 | INFO     | apps.llm.service:generate_stream - 🚀 Начало стриминговой генерации...
+2025-11-11 14:32:44 | INFO     | apps.tts.xtts_service:synthesize_stream - 📝 Синтез предложения #1: 'Привет!...'
+2025-11-11 14:32:44 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 14:32:49 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Привет!...' → 1.8s аудио [5606ms]
+2025-11-11 14:32:49 | INFO     | apps.api.routes:stream_generator - 📤 Отправлено предложение #1
+2025-11-11 14:32:56 | INFO     | apps.llm.service:generate_stream - ✅ LLM стрим завершён: 'Привет! Тебя зовут Никита, и ты работаешь над прое...' [1561→38 tokens, 143751ms]
+2025-11-11 14:32:56 | INFO     | apps.tts.xtts_service:synthesize_stream - 📝 Синтез финального фрагмента: 'Тебя зовут Никита, и ты работаешь над проектом гол...'
+2025-11-11 14:32:56 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 14:33:22 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Тебя зовут Никита, и ты работа...' → 8.6s аудио [25966ms]
+2025-11-11 14:33:22 | INFO     | apps.api.routes:stream_generator - 📤 Отправлено предложение #2
+2025-11-11 14:33:22 | SUCCESS  | apps.tts.xtts_service:synthesize_stream - ✅ TTS стрим завершён (2 предложений)
+2025-11-11 14:33:22 | SUCCESS  | apps.api.routes:stream_generator - ✅ Стриминг завершён!
+2025-11-11 14:43:42 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 14:43:42 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 14:43:42 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 14:48:57 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 14:48:57 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 14:48:57 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 14:48:58 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 14:48:58 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 14:48:58 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 14:48:58 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 14:48:58 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 14:48:58 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 14:48:58 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 14:49:05 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 14:49:05 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 14:49:05 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 14:49:05 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 14:49:05 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 14:49:05 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 14:49:05 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 14:49:07 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 14:49:23 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 14:49:23 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 14:49:23 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 14:49:23 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 14:49:23 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 14:49:23 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 14:49:38 | INFO     | apps.api.routes:stream_generator - 🎙️ Шаг 1: ASR...
+2025-11-11 14:49:39 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет! Ты знаешь, как меня зовут, и чем я занимаю...' [conf=0.59, 1131ms]
+2025-11-11 14:49:39 | INFO     | apps.api.routes:stream_generator - ✅ Распознано: Привет! Ты знаешь, как меня зовут, и чем я занимаюсь?
+2025-11-11 14:49:39 | INFO     | apps.api.routes:stream_generator - 📚 Шаг 2: RAG (параллельно)...
+2025-11-11 14:49:39 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.470, 208ms]
+2025-11-11 14:49:39 | INFO     | apps.api.routes:stream_generator - ✅ Найдено 4 чанков
+2025-11-11 14:49:39 | INFO     | apps.api.routes:stream_generator - 🚀 Шаг 3: Стриминг LLM → TTS...
+2025-11-11 14:49:39 | INFO     | apps.tts.xtts_service:synthesize_stream - 🎤 Начало стримингового TTS (batch mode)...
+2025-11-11 14:49:39 | INFO     | apps.llm.service:generate_stream - 🚀 Начало стриминговой генерации...
+2025-11-11 14:52:05 | INFO     | apps.llm.service:generate_stream - ✅ LLM стрим завершён: 'Здравствуйте! Меня зовут Никита, и я работаю над п...' [1562→41 tokens, 146520ms]
+2025-11-11 14:52:05 | INFO     | apps.tts.xtts_service:synthesize_stream - 📦 Финальный batch: 2 предложений
+2025-11-11 14:52:05 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 14:52:12 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Здравствуйте!...' → 1.9s аудио [6036ms]
+2025-11-11 14:52:12 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 14:52:30 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Меня зовут Никита, и я работаю...' → 6.6s аудио [18555ms]
+2025-11-11 14:52:30 | INFO     | apps.api.routes:stream_generator - 📤 Отправлено предложение #1
+2025-11-11 14:52:30 | INFO     | apps.api.routes:stream_generator - 📤 Отправлено предложение #2
+2025-11-11 14:52:30 | SUCCESS  | apps.tts.xtts_service:synthesize_stream - ✅ TTS стрим завершён (2 предложений)
+2025-11-11 14:52:30 | SUCCESS  | apps.api.routes:stream_generator - ✅ Стриминг завершён!
+2025-11-11 14:52:47 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 14:52:47 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 14:52:47 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 15:02:24 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 15:02:24 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 15:02:24 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 15:02:25 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 15:02:25 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 15:02:25 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q3_K_M.gguf
+2025-11-11 15:02:27 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q3_K_M
+2025-11-11 15:02:27 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 15:02:27 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 15:02:27 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 15:02:34 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 15:02:34 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 15:02:34 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 15:02:34 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 15:02:34 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 15:02:34 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 15:02:34 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 15:02:37 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 15:02:58 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 15:02:58 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 15:02:58 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 15:02:58 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 15:02:58 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 15:02:58 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 15:03:16 | INFO     | apps.api.routes:stream_generator - 🎙️ Шаг 1: ASR...
+2025-11-11 15:03:18 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет! Как меня зовут?...' [conf=0.42, 2235ms]
+2025-11-11 15:03:18 | INFO     | apps.api.routes:stream_generator - ✅ Распознано: Привет! Как меня зовут?
+2025-11-11 15:03:18 | INFO     | apps.api.routes:stream_generator - 📚 Шаг 2: RAG (параллельно)...
+2025-11-11 15:03:19 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.456, 376ms]
+2025-11-11 15:03:19 | INFO     | apps.api.routes:stream_generator - ✅ Найдено 4 чанков
+2025-11-11 15:03:19 | INFO     | apps.api.routes:stream_generator - 🚀 Шаг 3: Стриминг LLM → TTS...
+2025-11-11 15:03:19 | INFO     | apps.tts.xtts_service:synthesize_stream - 🎤 Начало стримингового TTS (batch mode)...
+2025-11-11 15:03:19 | INFO     | apps.llm.service:generate_stream - 🚀 Начало стриминговой генерации...
+2025-11-11 15:05:28 | INFO     | apps.llm.service:generate_stream - ✅ LLM стрим завершён: 'Похоже, вы задали этот вопрос самому себе. Если у ...' [1551→64 tokens, 129010ms]
+2025-11-11 15:05:28 | INFO     | apps.tts.xtts_service:synthesize_stream - 📦 Финальный batch: 2 предложений
+2025-11-11 15:05:28 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 15:05:40 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Похоже, вы задали этот вопрос ...' → 3.8s аудио [12823ms]
+2025-11-11 15:05:40 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 15:06:14 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Если у вас есть имя, которое в...' → 10.8s аудио [33304ms]
+2025-11-11 15:06:14 | INFO     | apps.api.routes:stream_generator - 📤 Отправлено предложение #1
+2025-11-11 15:06:14 | INFO     | apps.api.routes:stream_generator - 📤 Отправлено предложение #2
+2025-11-11 15:06:14 | SUCCESS  | apps.tts.xtts_service:synthesize_stream - ✅ TTS стрим завершён (2 предложений)
+2025-11-11 15:06:14 | SUCCESS  | apps.api.routes:stream_generator - ✅ Стриминг завершён!
+2025-11-11 15:06:14 | INFO     | apps.api.routes:stream_generator - 🎙️ Шаг 1: ASR...
+2025-11-11 15:06:15 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет!...' [conf=0.28, 989ms]
+2025-11-11 15:06:15 | INFO     | apps.api.routes:stream_generator - ✅ Распознано: Привет!
+2025-11-11 15:06:15 | INFO     | apps.api.routes:stream_generator - 📚 Шаг 2: RAG (параллельно)...
+2025-11-11 15:06:15 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.433, 217ms]
+2025-11-11 15:06:15 | INFO     | apps.api.routes:stream_generator - ✅ Найдено 4 чанков
+2025-11-11 15:06:15 | INFO     | apps.api.routes:stream_generator - 🚀 Шаг 3: Стриминг LLM → TTS...
+2025-11-11 15:06:15 | INFO     | apps.tts.xtts_service:synthesize_stream - 🎤 Начало стримингового TTS (batch mode)...
+2025-11-11 15:06:15 | INFO     | apps.llm.service:generate_stream - 🚀 Начало стриминговой генерации...
+2025-11-11 15:06:19 | INFO     | apps.tts.xtts_service:synthesize_stream - 📦 Batch синтез: 2 предложений
+2025-11-11 15:06:29 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 15:06:29 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 15:06:29 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 15:06:49 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 15:06:49 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 15:06:49 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 15:06:50 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 15:06:50 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 15:06:50 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q3_K_M.gguf
+2025-11-11 15:06:53 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q3_K_M
+2025-11-11 15:06:53 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 15:06:53 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 15:06:53 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 15:07:00 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 15:07:00 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 15:07:00 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 15:07:00 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 15:07:00 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 15:07:00 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 15:07:00 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 15:07:03 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 15:07:22 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 15:07:22 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 15:07:22 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 15:07:22 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 15:07:22 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 15:07:22 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 15:07:45 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет, Бот. Ты знаешь, как меня зовут?...' [conf=0.46, 2124ms]
+2025-11-11 15:07:45 | INFO     | apps.api.routes:audio_query - Распознано: Привет, Бот. Ты знаешь, как меня зовут?
+2025-11-11 15:07:45 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 4 чанков [top score=0.493, 234ms]
+2025-11-11 15:09:49 | INFO     | apps.llm.service:generate - LLM: 'Привет! Меня зовут Никита, и я разрабатываю голосо...' [1559→33 tokens, 123737ms]
+2025-11-11 15:09:49 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 15:10:23 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Привет! Меня зовут Никита, и я...' → 10.1s аудио [34320ms]
+2025-11-11 15:11:58 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 15:11:58 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 15:11:58 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 15:12:33 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 15:12:33 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 15:12:33 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 15:12:34 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 15:12:34 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 15:12:34 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 15:12:37 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 15:12:37 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 15:12:37 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 15:12:37 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 15:12:49 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 15:12:49 | INFO     | apps.rag.chunker:__init__ - Chunker: recursive, size=800, overlap=100
+2025-11-11 15:12:49 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 15:12:49 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 15:12:49 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован
+2025-11-11 15:12:49 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 15:12:49 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 15:12:53 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 15:13:35 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 15:13:35 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 15:13:35 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 15:13:35 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 15:13:35 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 15:13:35 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 15:24:34 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 15:24:34 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 15:24:34 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 15:24:54 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 15:24:54 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 15:24:54 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 15:24:55 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 15:24:55 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 15:24:55 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 15:24:59 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-11 15:24:59 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 15:24:59 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 15:24:59 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 15:24:59 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 15:25:06 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 15:25:06 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: 'recursive'
+2025-11-11 15:27:16 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 15:27:16 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 15:27:16 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 15:27:17 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 15:27:17 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 15:27:17 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 15:27:23 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-11 15:27:23 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 15:27:23 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 15:27:23 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 15:27:24 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 15:27:30 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 15:27:30 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=500
+2025-11-11 15:27:30 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 15:27:30 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 15:27:30 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=2, threshold=0.4)
+2025-11-11 15:27:30 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 15:27:30 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 15:27:34 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 15:27:54 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 15:27:54 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 15:27:54 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 15:27:54 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 15:27:54 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 15:27:54 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 15:28:13 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет, как меня зовут?...' [conf=0.43, 2285ms]
+2025-11-11 15:28:13 | INFO     | apps.api.routes:audio_query - Распознано: Привет, как меня зовут?
+2025-11-11 15:28:13 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 2 чанков [top score=0.454, 308ms]
+2025-11-11 15:28:13 | WARNING  | apps.rag.retriever:format_context - Достигнут лимит контекста (1500 символов)
+2025-11-11 15:28:53 | INFO     | apps.llm.service:generate - LLM: 'Вы называетесь Никита Кап....' [457→10 tokens, 40103ms]
+2025-11-11 15:28:53 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 15:29:11 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Вы называетесь Никита Кап....' → 3.1s аудио [17408ms]
+2025-11-11 15:29:30 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Еще раз повторяю как меня зовут, я не услышал....' [conf=0.57, 2126ms]
+2025-11-11 15:29:30 | INFO     | apps.api.routes:audio_query - Распознано: Еще раз повторяю как меня зовут, я не услышал.
+2025-11-11 15:29:31 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 2 чанков [top score=0.473, 362ms]
+2025-11-11 15:29:31 | WARNING  | apps.rag.retriever:format_context - Достигнут лимит контекста (1500 символов)
+2025-11-11 15:30:07 | INFO     | apps.llm.service:generate - LLM: 'Вы зоветесь Никита....' [488→8 tokens, 35734ms]
+2025-11-11 15:30:07 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 15:30:18 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Вы зоветесь Никита....' → 2.8s аудио [11347ms]
+2025-11-11 15:30:39 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Какая у меня почта?...' [conf=0.52, 1723ms]
+2025-11-11 15:30:39 | INFO     | apps.api.routes:audio_query - Распознано: Какая у меня почта?
+2025-11-11 15:30:39 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 2 чанков [top score=0.409, 250ms]
+2025-11-11 15:30:39 | WARNING  | apps.rag.retriever:format_context - Достигнут лимит контекста (1500 символов)
+2025-11-11 15:31:25 | INFO     | apps.llm.service:generate - LLM: 'У вас почта nikitakap16020@gmail.com....' [552→16 tokens, 46092ms]
+2025-11-11 15:31:25 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 15:31:46 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'У вас почта nikitakap16020@gma...' → 6.2s аудио [20457ms]
+2025-11-11 15:40:18 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 15:40:18 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 15:40:18 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 15:40:40 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 15:40:40 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 15:40:40 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 15:40:41 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 15:40:41 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 15:40:41 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 15:40:47 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-11 15:40:47 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 15:40:47 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 15:40:47 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 15:40:47 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 15:40:55 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 15:40:55 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=600
+2025-11-11 15:40:55 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 15:40:55 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 15:40:55 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=3, threshold=0.35)
+2025-11-11 15:40:55 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 15:40:55 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 15:40:58 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 15:41:19 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 15:41:19 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 15:41:19 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 15:41:19 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 15:41:19 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 15:41:19 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 15:41:42 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет, скажи, как меня зовут?...' [conf=0.64, 7472ms]
+2025-11-11 15:41:42 | INFO     | apps.api.routes:audio_query - Распознано: Привет, скажи, как меня зовут?
+2025-11-11 15:41:42 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 3 чанков [top score=0.462, 286ms]
+2025-11-11 15:41:42 | WARNING  | apps.rag.retriever:format_context - Достигнут лимит контекста (1200 символов)
+2025-11-11 15:42:27 | INFO     | apps.llm.service:generate - LLM: 'Привет! Тебя зовут Никита Кап....' [494→16 tokens, 44439ms]
+2025-11-11 15:42:27 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 15:42:40 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Привет! Тебя зовут Никита Кап....' → 4.6s аудио [13614ms]
+2025-11-11 15:43:25 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 15:43:25 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 15:43:25 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 16:07:55 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 16:07:56 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 16:07:56 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 16:07:56 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 16:07:56 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 16:07:56 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 16:08:02 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-11 16:08:03 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 16:08:03 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 16:08:03 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 16:08:03 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 16:08:11 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 16:08:11 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-11 16:08:11 | INFO     | apps.rag.retriever:_ensure_collection - Создание коллекции: documents
+2025-11-11 16:08:11 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: 1 validation error for HnswConfigDiff
+ef
+  Extra inputs are not permitted [type=extra_forbidden, input_value=48, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2025-11-11 16:10:35 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 16:10:35 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 16:10:35 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 16:10:36 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 16:10:36 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 16:10:36 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 16:10:40 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-11 16:10:40 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 16:10:40 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 16:10:40 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 16:10:40 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 16:10:46 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 16:10:46 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-11 16:10:46 | INFO     | apps.rag.retriever:_ensure_collection - Создание коллекции: documents
+2025-11-11 16:10:46 | SUCCESS  | apps.rag.retriever:_ensure_collection - ✓ Коллекция documents создана
+2025-11-11 16:10:46 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 16:10:46 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-11 16:10:46 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 16:10:46 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 16:10:48 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 16:11:06 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 16:11:06 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 16:11:06 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 16:11:06 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 16:11:06 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 16:11:06 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 16:12:18 | INFO     | apps.feedback.storage:save_document - Документ 3 сохранён: информация обо мне 
+2025-11-11 16:12:18 | INFO     | apps.rag.retriever:index_document - Индексация документа: data/raw/6315d133-0406-415e-bb62-9ed01f11435f_about_me.txt
+2025-11-11 16:12:18 | INFO     | apps.rag.chunker:split_text - Текст разбит на 8 чанков (метод: semantic)
+2025-11-11 16:12:18 | INFO     | apps.rag.retriever:index_document - Создано 8 чанков
+2025-11-11 16:12:21 | INFO     | apps.rag.embedder:embed_batch - Создано 8 эмбеддингов [2389ms, ~298.6ms/текст]
+2025-11-11 16:12:21 | SUCCESS  | apps.rag.retriever:index_document - ✓ Документ проиндексирован: 8 чанков
+2025-11-11 16:12:21 | SUCCESS  | apps.api.routes:upload_document - Документ about_me.txt проиндексирован
+2025-11-11 16:12:48 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет, ты знаешь, как меня зовут?...' [conf=0.50, 5534ms]
+2025-11-11 16:12:48 | INFO     | apps.api.routes:audio_query - Распознано: Привет, ты знаешь, как меня зовут?
+2025-11-11 16:12:49 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 5 чанков [top score=0.549, 171ms]
+2025-11-11 16:13:20 | INFO     | apps.llm.service:generate - LLM: 'Да, меня зовут Никита....' [409→11 tokens, 31644ms]
+2025-11-11 16:13:20 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 16:13:29 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Да, меня зовут Никита....' → 2.8s аудио [8517ms]
+2025-11-11 16:13:48 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Где я живу?...' [conf=0.64, 1066ms]
+2025-11-11 16:13:48 | INFO     | apps.api.routes:audio_query - Распознано: Где я живу?
+2025-11-11 16:13:48 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 5 чанков [top score=0.502, 177ms]
+2025-11-11 16:14:19 | INFO     | apps.llm.service:generate - LLM: 'Вы живете в Батуми, Аджария, Грузия....' [465→18 tokens, 31513ms]
+2025-11-11 16:14:19 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 16:14:28 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Вы живете в Батуми, Аджария, Г...' → 3.7s аудио [8423ms]
+2025-11-11 16:16:09 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Чем я занимаюсь?...' [conf=0.60, 1000ms]
+2025-11-11 16:16:09 | INFO     | apps.api.routes:audio_query - Распознано: Чем я занимаюсь?
+2025-11-11 16:16:09 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 5 чанков [top score=0.529, 174ms]
+2025-11-11 16:16:42 | INFO     | apps.llm.service:generate - LLM: 'Вы работаете над проектом голосового ассистента на...' [502→22 tokens, 32902ms]
+2025-11-11 16:16:42 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 16:16:54 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Вы работаете над проектом голо...' → 5.3s аудио [12089ms]
+2025-11-11 16:17:12 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 16:17:12 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 16:17:12 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 16:18:15 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 16:18:15 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 16:18:15 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 16:18:16 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 16:18:16 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 16:18:16 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 16:18:22 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-11 16:18:22 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 16:18:22 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 16:18:22 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 16:18:22 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 16:18:28 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 16:18:28 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-11 16:18:28 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 16:18:28 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 16:18:28 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-11 16:18:28 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 16:18:28 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 16:18:32 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 16:18:51 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 16:18:51 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 16:18:51 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 16:18:51 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 16:18:52 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 16:18:52 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 16:20:17 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 16:20:17 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 16:20:17 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 16:20:37 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 16:20:37 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 16:20:37 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 16:20:37 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 16:20:37 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 16:20:37 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 16:20:43 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-11 16:20:43 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 16:20:43 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 16:20:43 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 16:20:43 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 16:20:49 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 16:20:49 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-11 16:20:49 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 16:20:49 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 16:20:49 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-11 16:20:49 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 16:20:49 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 16:20:51 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 16:21:08 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 16:21:08 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 16:21:08 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 16:21:08 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 16:21:08 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 16:21:08 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 16:33:32 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет, как меня зовут?...' [conf=0.60, 5503ms]
+2025-11-11 16:33:32 | INFO     | apps.api.routes:audio_query - Распознано: Привет, как меня зовут?
+2025-11-11 16:33:32 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 5 чанков [top score=0.538, 218ms]
+2025-11-11 16:33:32 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:33:32 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:33:32 | WARNING  | apps.llm.service:generate - 📏 РАЗМЕР ПРОМПТА:
+2025-11-11 16:33:32 | WARNING  | apps.llm.service:generate -    Символов: 1183
+2025-11-11 16:33:32 | WARNING  | apps.llm.service:generate -    Слов: 163
+2025-11-11 16:33:32 | WARNING  | apps.llm.service:generate -    Токенов: 444
+2025-11-11 16:33:32 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:33:32 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:33:32 | WARNING  | apps.llm.service:generate - 🚀 Начало генерации (max_tokens=100)...
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate - ⏱️ ВРЕМЯ ГЕНЕРАЦИИ: 35078ms (35.1s)
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate - 📊 ИТОГОВАЯ СТАТИСТИКА:
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate -    Входных токенов: 444
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate -    Выходных токенов: 14
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate -    Время генерации: 35078ms
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate -    Общее время: 35086ms
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate -    Скорость: 0.40 токенов/сек
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:34:07 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:34:07 | INFO     | apps.llm.service:generate - LLM: 'Вы сказали, что вас зовут Никита....' [444→14 tokens, 35086ms]
+2025-11-11 16:34:07 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 16:34:18 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Вы сказали, что вас зовут Ники...' → 3.4s аудио [10290ms]
+2025-11-11 16:42:20 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 16:42:20 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 16:42:20 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 16:42:42 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 16:42:42 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 16:42:42 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 16:42:43 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 16:42:43 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 16:42:43 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 16:42:48 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-11 16:42:48 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 16:42:48 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 16:42:48 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 16:42:48 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 16:42:54 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 16:42:54 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-11 16:42:54 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 16:42:54 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 16:42:54 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-11 16:42:54 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 16:42:54 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 16:42:56 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 16:43:13 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 16:43:13 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 16:43:13 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 16:43:13 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 16:43:13 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 16:43:13 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 16:43:57 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Чем я занимаюсь?...' [conf=0.71, 5354ms]
+2025-11-11 16:43:57 | INFO     | apps.api.routes:audio_query - Распознано: Чем я занимаюсь?
+2025-11-11 16:43:57 | INFO     | apps.rag.retriever:retrieve - 💾 RAG из Redis: 'Чем я занимаюсь?...'
+2025-11-11 16:43:57 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:43:57 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:43:57 | WARNING  | apps.llm.service:generate - 📏 РАЗМЕР ПРОМПТА:
+2025-11-11 16:43:57 | WARNING  | apps.llm.service:generate -    Символов: 1063
+2025-11-11 16:43:57 | WARNING  | apps.llm.service:generate -    Слов: 144
+2025-11-11 16:43:57 | WARNING  | apps.llm.service:generate -    Токенов: 401
+2025-11-11 16:43:57 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:43:57 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:43:57 | WARNING  | apps.llm.service:generate - 🚀 Начало генерации (max_tokens=100)...
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate - ⏱️ ВРЕМЯ ГЕНЕРАЦИИ: 32356ms (32.4s)
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate - 📊 ИТОГОВАЯ СТАТИСТИКА:
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate -    Входных токенов: 401
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate -    Выходных токенов: 22
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate -    Время генерации: 32356ms
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate -    Общее время: 32363ms
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate -    Скорость: 0.68 токенов/сек
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:44:30 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:44:30 | INFO     | apps.llm.service:generate - LLM: 'Вы работаете над проектом голосового ассистента на...' [401→22 tokens, 32363ms]
+2025-11-11 16:44:30 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 16:44:44 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Вы работаете над проектом голо...' → 5.7s аудио [13948ms]
+2025-11-11 16:46:13 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 16:46:13 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 16:46:13 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-11 16:48:43 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-11 16:48:43 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-11 16:48:43 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-11 16:48:44 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-11 16:48:44 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-11 16:48:44 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-11 16:48:49 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-11 16:48:50 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-11 16:48:50 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-11 16:48:50 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-11 16:48:50 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-11 16:48:59 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-11 16:48:59 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-11 16:48:59 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-11 16:48:59 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-11 16:48:59 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-11 16:48:59 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-11 16:48:59 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-11 16:49:17 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-11 16:49:33 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-11 16:49:33 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-11 16:49:33 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-11 16:49:33 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-11 16:49:34 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-11 16:49:34 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-11 16:49:48 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Чем я занимаюсь?...' [conf=0.68, 5496ms]
+2025-11-11 16:49:48 | INFO     | apps.api.routes:audio_query - Распознано: Чем я занимаюсь?
+2025-11-11 16:49:48 | INFO     | apps.rag.retriever:retrieve - 💾 RAG из Redis: 'Чем я занимаюсь?...'
+2025-11-11 16:49:48 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:49:48 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:49:48 | WARNING  | apps.llm.service:generate - 📏 РАЗМЕР ПРОМПТА:
+2025-11-11 16:49:48 | WARNING  | apps.llm.service:generate -    Символов: 1063
+2025-11-11 16:49:48 | WARNING  | apps.llm.service:generate -    Слов: 144
+2025-11-11 16:49:48 | WARNING  | apps.llm.service:generate -    Токенов: 401
+2025-11-11 16:49:48 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:49:48 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:49:48 | WARNING  | apps.llm.service:generate - 🚀 Начало генерации (max_tokens=100)...
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate - ⏱️ ВРЕМЯ ГЕНЕРАЦИИ: 31761ms (31.8s)
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate - 📊 ИТОГОВАЯ СТАТИСТИКА:
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate -    Входных токенов: 401
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate -    Выходных токенов: 22
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate -    Время генерации: 31761ms
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate -    Общее время: 31766ms
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate -    Скорость: 0.69 токенов/сек
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-11 16:50:19 | WARNING  | apps.llm.service:generate - 
+2025-11-11 16:50:19 | INFO     | apps.llm.service:generate - LLM: 'Вы работаете над проектом голосового ассистента на...' [401→22 tokens, 31766ms]
+2025-11-11 16:50:19 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-11 16:50:36 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Вы работаете над проектом голо...' → 6.6s аудио [16576ms]
+2025-11-11 20:59:09 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-11 20:59:09 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-11 20:59:09 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-12 15:18:37 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-12 15:18:37 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-12 15:18:37 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-12 15:18:38 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-12 15:18:38 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-12 15:18:38 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-12 15:18:46 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-12 15:18:46 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-12 15:18:46 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-12 15:18:46 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-12 15:18:46 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-12 15:18:55 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-12 15:18:55 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-12 15:18:55 | INFO     | apps.rag.retriever:_ensure_collection - Коллекция documents уже существует
+2025-11-12 15:18:55 | SUCCESS  | apps.rag.retriever:__init__ - ✅ Redis кэш подключен
+2025-11-12 15:18:55 | SUCCESS  | apps.rag.retriever:__init__ - ✓ RAG Retriever инициализирован (top_k=5, threshold=0.3)
+2025-11-12 15:18:55 | INFO     | apps.api.main:lifespan - Инициализация TTS...
+2025-11-12 15:18:55 | INFO     | apps.tts.xtts_service:__init__ - Загрузка TTS модели: tts_models/multilingual/multi-dataset/xtts_v2
+2025-11-12 15:19:00 | INFO     | apps.tts.xtts_service:__init__ - TTS конфиги добавлены в PyTorch safe_globals
+2025-11-12 15:19:21 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ Референсный голос загружен: ./data/voices/default.wav
+2025-11-12 15:19:21 | SUCCESS  | apps.tts.xtts_service:__init__ - ✓ TTS tts_models/multilingual/multi-dataset/xtts_v2 загружена на cpu
+2025-11-12 15:19:21 | INFO     | apps.api.main:lifespan - Инициализация хранилища фидбека...
+2025-11-12 15:19:21 | INFO     | apps.feedback.storage:__init__ - Подключение к PostgreSQL: localhost:5432/voice_assistant
+2025-11-12 15:19:21 | SUCCESS  | apps.feedback.storage:__init__ - ✓ Подключение к БД установлено
+2025-11-12 15:19:21 | SUCCESS  | apps.api.main:lifespan - ✓ Все сервисы инициализированы
+2025-11-12 15:20:06 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Привет! Расскажи, как меня зовут и чем я занимаюсь...' [conf=0.53, 5923ms]
+2025-11-12 15:20:06 | INFO     | apps.api.routes:audio_query - Распознано: Привет! Расскажи, как меня зовут и чем я занимаюсь.
+2025-11-12 15:20:06 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 5 чанков [top score=0.585, 273ms]
+2025-11-12 15:20:06 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:20:06 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:20:06 | WARNING  | apps.llm.service:generate - 📏 РАЗМЕР ПРОМПТА:
+2025-11-12 15:20:06 | WARNING  | apps.llm.service:generate -    Символов: 1211
+2025-11-12 15:20:06 | WARNING  | apps.llm.service:generate -    Слов: 168
+2025-11-12 15:20:06 | WARNING  | apps.llm.service:generate -    Токенов: 454
+2025-11-12 15:20:06 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:20:06 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:20:06 | WARNING  | apps.llm.service:generate - 🚀 Начало генерации (max_tokens=100)...
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate - ⏱️ ВРЕМЯ ГЕНЕРАЦИИ: 55231ms (55.2s)
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate - 📊 ИТОГОВАЯ СТАТИСТИКА:
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate -    Входных токенов: 454
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate -    Выходных токенов: 33
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate -    Время генерации: 55231ms
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate -    Общее время: 55238ms
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate -    Скорость: 0.60 токенов/сек
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:21:02 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:21:02 | INFO     | apps.llm.service:generate - LLM: 'Тебя зовут Никита. Ты работаешь над проектом голос...' [454→33 tokens, 55238ms]
+2025-11-12 15:21:02 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-12 15:21:37 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Тебя зовут Никита. Ты работаеш...' → 9.5s аудио [35364ms]
+2025-11-12 15:22:04 | INFO     | apps.asr.whisper_service:transcribe - ASR: 'Повтори, пожалуйста, еще раз, как меня зовут, и че...' [conf=0.62, 1330ms]
+2025-11-12 15:22:04 | INFO     | apps.api.routes:audio_query - Распознано: Повтори, пожалуйста, еще раз, как меня зовут, и чем я занимаюсь.
+2025-11-12 15:22:05 | INFO     | apps.rag.retriever:retrieve - RAG: найдено 5 чанков [top score=0.544, 268ms]
+2025-11-12 15:22:05 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:22:05 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:22:05 | WARNING  | apps.llm.service:generate - 📏 РАЗМЕР ПРОМПТА:
+2025-11-12 15:22:05 | WARNING  | apps.llm.service:generate -    Символов: 1437
+2025-11-12 15:22:05 | WARNING  | apps.llm.service:generate -    Слов: 194
+2025-11-12 15:22:05 | WARNING  | apps.llm.service:generate -    Токенов: 539
+2025-11-12 15:22:05 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:22:05 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:22:05 | ERROR    | apps.llm.service:generate - ⚠️⚠️⚠️ ПРОМПТ СЛИШКОМ БОЛЬШОЙ! (539 токенов)
+2025-11-12 15:22:05 | ERROR    | apps.llm.service:generate - Первые 200 символов промпта:
+2025-11-12 15:22:05 | ERROR    | apps.llm.service:generate - <|im_start|>system
+Ты умный голосовой ассистент. Отвечай кратко и по делу - максимум 2-3 предложения.
+Используй информацию из контекста если она предоставлена.
+
+
+    ВАЖНАЯ ИНФОРМАЦИЯ ИЗ БАЗЫ ЗНАНИЙ:
+
+2025-11-12 15:22:05 | WARNING  | apps.llm.service:generate - 🚀 Начало генерации (max_tokens=100)...
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate - ⏱️ ВРЕМЯ ГЕНЕРАЦИИ: 13487ms (13.5s)
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate - 📊 ИТОГОВАЯ СТАТИСТИКА:
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate -    Входных токенов: 539
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate -    Выходных токенов: 33
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate -    Время генерации: 13487ms
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate -    Общее время: 13497ms
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate -    Скорость: 2.45 токенов/сек
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate - ============================================================
+2025-11-12 15:22:18 | WARNING  | apps.llm.service:generate - 
+2025-11-12 15:22:18 | INFO     | apps.llm.service:generate - LLM: 'Тебя зовут Никита. Ты работаешь над проектом голос...' [539→33 tokens, 13497ms]
+2025-11-12 15:22:18 | INFO     | apps.tts.xtts_service:synthesize - Используется клонирование голоса: ./data/voices/default.wav
+2025-11-12 15:22:53 | INFO     | apps.tts.xtts_service:synthesize - TTS: 'Тебя зовут Никита. Ты работаеш...' → 9.3s аудио [34619ms]
+2025-11-12 20:08:58 | INFO     | apps.api.main:lifespan - Остановка сервисов...
+2025-11-12 20:08:58 | INFO     | apps.feedback.storage:close - Соединение с БД закрыто
+2025-11-12 20:08:58 | INFO     | apps.api.main:lifespan - 👋 API остановлен
+2025-11-28 15:38:58 | INFO     | apps.api.main:lifespan - 🚀 Запуск Voice Assistant API...
+2025-11-28 15:38:58 | INFO     | apps.api.main:lifespan - Инициализация ASR...
+2025-11-28 15:38:58 | INFO     | apps.asr.whisper_service:__init__ - Загрузка Whisper модели: base
+2025-11-28 15:38:59 | SUCCESS  | apps.asr.whisper_service:__init__ - ✓ Whisper base загружена на cpu
+2025-11-28 15:38:59 | INFO     | apps.api.main:lifespan - Инициализация LLM...
+2025-11-28 15:38:59 | INFO     | apps.llm.service:_init_llama_cpp - Загрузка LLM: ./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf
+2025-11-28 15:39:05 | INFO     | apps.llm.service:_init_llama_cpp - 🔥 Прогрев модели...
+2025-11-28 15:39:06 | SUCCESS  | apps.llm.service:_init_llama_cpp - ✓ LLM загружена: Qwen2.5-7B-Instruct-Q5_K_M
+2025-11-28 15:39:06 | INFO     | apps.api.main:lifespan - Инициализация RAG...
+2025-11-28 15:39:06 | INFO     | apps.rag.retriever:__init__ - Подключение к Qdrant: http://localhost:6333
+2025-11-28 15:39:10 | INFO     | apps.rag.embedder:__init__ - Загрузка модели эмбеддингов: BAAI/bge-m3
+2025-11-28 15:39:17 | SUCCESS  | apps.rag.embedder:__init__ - ✓ Embedder BAAI/bge-m3 загружен на cpu
+2025-11-28 15:39:17 | INFO     | apps.rag.chunker:__init__ - TextChunker инициализирован: method=semantic, chunk_size=150
+2025-11-28 15:39:21 | ERROR    | apps.api.main:lifespan - ❌ Ошибка инициализации: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение

@@ -1,0 +1,134 @@
+# ============================================
+# PRODUCTION-READY CONFIGURATION (CPU OPTIMIZED)
+# ============================================
+
+asr:
+  model_name: "base"
+  model_type: "faster-whisper"
+  device: "cpu"
+  compute_type: "int8"
+  language: "ru"
+  beam_size: 3
+  vad_filter: true
+  vad_parameters:
+    threshold: 0.5
+    min_speech_duration_ms: 250
+    max_speech_duration_s: 30
+    min_silence_duration_ms: 1000
+    speech_pad_ms: 400
+
+embeddings:
+  model_name: "BAAI/bge-m3"
+  model_type: "flag"
+  device: "cpu"
+  batch_size: 16
+  max_length: 512
+  normalize_embeddings: true
+  pooling: "mean"
+
+llm:
+  backend: "llama_cpp"
+  
+  llama_cpp:
+    model_path: "./models/Qwen2.5-7B-Instruct-Q5_K_M.gguf"
+    n_ctx: 1536
+    n_batch: 256
+    n_ubatch: 256
+    n_threads: 12
+    n_threads_batch: 12
+    n_gpu_layers: 0
+    use_mmap: false
+    use_mlock: true
+    rope_freq_base: 10000.0
+    rope_freq_scale: 1.0
+    mul_mat_q: true
+    verbose: false
+  
+  generation:
+    max_tokens: 100
+    temperature: 0.7
+    top_p: 0.9
+    top_k: 40
+    repeat_penalty: 1.15
+    frequency_penalty: 0.0
+    presence_penalty: 0.0
+    stop_sequences:
+      - "<|im_end|>"
+      - "<|endoftext|>"
+      - "\n\n\n"
+      - "Human:"
+      - "Assistant:"
+  
+  system_prompt: |
+    Ты — консультант по Мультинумерологии. Помогаешь людям понять себя через числа.
+    
+    Говори тепло, как мудрый друг. Отвечай кратко (2-3 предложения), если не просят подробнее.
+    
+    Используй информацию из контекста. Не выдумывай.
+
+tts:
+  model_name: "tts_models/multilingual/multi-dataset/xtts_v2"
+  device: "cpu"
+  language: "ru"
+  speaker_wav: "./data/voices/default.wav"
+  
+  synthesis:
+    speed: 1.2
+    temperature: 0.75
+    length_penalty: 1.0
+    repetition_penalty: 5.0
+    top_k: 50
+    top_p: 0.85
+    enable_text_splitting: true
+    stream: false
+  
+  audio:
+    sample_rate: 24000
+    format: "wav"
+    channels: 1
+
+reranker:
+  enabled: false
+  model_name: "BAAI/bge-reranker-v2-m3"
+  device: "cpu"
+  batch_size: 8
+  top_n: 3
+
+training:
+  base_model: "Qwen/Qwen2.5-7B-Instruct"
+  adapter_output_dir: "./models/adapters"
+  
+  lora:
+    r: 16
+    lora_alpha: 32
+    lora_dropout: 0.05
+    target_modules:
+      - "q_proj"
+      - "k_proj"
+      - "v_proj"
+      - "o_proj"
+      - "gate_proj"
+      - "up_proj"
+      - "down_proj"
+    bias: "none"
+    task_type: "CAUSAL_LM"
+  
+  training_args:
+    learning_rate: 2.0e-4
+    num_train_epochs: 3
+    per_device_train_batch_size: 4
+    gradient_accumulation_steps: 4
+    warmup_steps: 100
+    logging_steps: 10
+    save_steps: 500
+    eval_steps: 500
+    save_total_limit: 3
+    fp16: true
+    optim: "paged_adamw_8bit"
+    lr_scheduler_type: "cosine"
+    max_grad_norm: 1.0
+  
+  dpo:
+    beta: 0.1
+    max_length: 1024
+    max_prompt_length: 512
